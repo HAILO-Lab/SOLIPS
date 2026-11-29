@@ -139,12 +139,12 @@ Notebooks can be opened with `python -m jupyterlab`. [assets](assets) contains F
 
 ## Supplementary materials
 
-`SOLIPS-supplementary.zip` contains 55 files: additional-experiment records and results, human ratings, rationale cases, construction materials, and Figures 4–7 with `notebooks/additional_experiments.ipynb`.
+[SOLIPS-supplementary.zip](SOLIPS-supplementary.zip) contains 55 files: additional-experiment records and results, human ratings, rationale cases, construction materials, and Figures 4–7 with `notebooks/additional_experiments.ipynb`.
 
-After downloading it from GitHub Releases, the archive can be extracted from the repository root and the full statistics calculated with:
+From the repository root, the archive can be extracted and the full statistics calculated with:
 
 ```bash
-python -m zipfile -e ../SOLIPS-supplementary.zip .
+python -m zipfile -e SOLIPS-supplementary.zip .
 python -B reproduce.py --scope all --output-dir ../solips_all_results
 ```
 
