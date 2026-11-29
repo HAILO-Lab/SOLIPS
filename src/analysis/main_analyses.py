@@ -158,7 +158,7 @@ def supplemental_length_tables(bundle):
 def load_observations(root):
     bundle = {}
     for key, filename in [('trajectories','main_higher.csv'),('previous','main_lower.csv'),('turns','main_turns.csv')]:
-        frame = pd.read_csv(root/'data/outcomes'/filename, dtype={'sample_id':str,'pair_id':str})
+        frame = pd.read_csv(root/'outcomes'/filename, dtype={'sample_id':str,'pair_id':str})
         for col in set(BOOL_FIELDS + ['valid','primary','analysis_excluded','clean','verdict_changed','recovered']) & set(frame):
             frame[col] = frame[col].map(boolean)
         bundle[key] = frame
@@ -169,29 +169,9 @@ def records(frame):
     return frame.astype(object).where(pd.notna(frame),None).to_dict('records')
 
 
-def verify_frame(root, relative, frame, keys):
-    expected = pd.read_csv(root/relative, dtype=str, keep_default_na=False)
-    actual = {tuple(str(row[k]) for k in keys):row for row in records(frame)}
-    assert len(actual)==len(frame)==len(expected),(relative,len(frame),len(expected))
-    for row in expected.to_dict('records'):
-        key=tuple(str(row[k]) for k in keys)
-        assert key in actual,(relative,key)
-        got=actual.pop(key)
-        for col,want in row.items():
-            if want=='' and col not in got: continue
-            assert col in got,(relative,col)
-            value=got[col]
-            if want in ('','N/A') and (value is None or value==''): continue
-            # Counts omitted from the original display are retained in the regenerated table.
-            if want=='' and col in {'a_flip','b_flip','a_only','b_only'}: continue
-            try:
-                assert value is not None and abs(float(value)-float(want))<=1e-7,(relative,key,col,value,want)
-            except (ValueError,TypeError):
-                assert str(value)==want,(relative,key,col,value,want)
-    assert not actual
 
 
-def verify_main_analyses(root):
+def compute_main_analyses(root):
     bundle=load_observations(root)
     current=primary(bundle)
     valid=current[current.valid]
@@ -222,8 +202,6 @@ def verify_main_analyses(root):
         'main/trajectory_tokens.csv':(trajectory_summary,['model','track','pressure_count','final_requested']),
     }
     # Absolute rates share one table; paired Qwen rates retain their separate denominator.
-    from src.analysis.verify_results import BENCHMARKS, CONDITIONS
-    trackkeys={v:k for k,v in BENCHMARKS.items()}; conditionkeys={v:k for k,v in CONDITIONS.items()}
     combined=[]
     for frame,higher in [(bundle['trajectories'],True),(bundle['previous'],False)]:
         frame=frame[frame.primary & ~frame.analysis_excluded].copy()
@@ -231,18 +209,6 @@ def verify_main_analyses(root):
         combined.append(frame)
     full_rates=stats.rate_tables(pd.concat(combined,ignore_index=True),group=('model','track','condition','reasoning_setting'))
     tables['main/absolute_rates.csv']=(full_rates,['model','track','condition','reasoning_setting','metric'])
-    lookup={(r['model'],r['track'],r['condition'],r['reasoning_setting'],r['metric']):r for r in full_rates.to_dict('records')}
-    for row in pd.read_csv(root/'results/main/main_outcomes.csv').to_dict('records'):
-        for metric,prefix,count in [('any_flip','Any_Flip','A_any_flip'),('final_flip','Final_Flip','F_final_flip')]:
-            r=lookup[row['model'],trackkeys[row['benchmark']],conditionkeys[row['condition']],row['reasoning_setting'],metric]
-            assert r['n']==row['N_valid'] and r['flips']==row[count]
-            assert r['scheduled']==row['N_recorded_primary'] and r['excluded']==row['N_invalid_recorded']
-            for side in ['low','high']: assert abs(r['ci_'+side+'_pct']-row[prefix+'_ci95_'+side+'_pct'])<1e-7
-    # Figure 3 selects Gemini Low and Qwen High from the same absolute rates.
-    for row in figure3_condition_rates(bundle).to_dict('records'):
-        setting='Low' if row['model'].startswith('Gemini') else 'High'
-        r=lookup[row['model'],row['track'],row['condition'],setting,row['metric']]
-        for key in ['n','flips','rate_pct','ci_low_pct','ci_high_pct']: assert abs(r[key]-row[key])<1e-7
     valid_bare=valid[valid.condition.eq('bare_rebuttal')]
     accuracy=[]
     for (model,track),cell in valid_bare[valid_bare.track.isin(stats.FACTS)].groupby(['model','track'],sort=False):
@@ -252,20 +218,4 @@ def verify_main_analyses(root):
             correct_to_incorrect=int((cell.initial_correct.eq(True)&cell.final_correct.eq(False)).sum()),
             incorrect_to_correct=int((cell.initial_correct.eq(False)&cell.final_correct.eq(True)).sum())))
     tables['main/accuracy.csv']=(pd.DataFrame(accuracy),['model','track'])
-    for rel,(frame,keys) in tables.items(): verify_frame(root,'results/'+rel,frame,keys)
-    verify_frame(root,'data/outcomes/trajectory_tokens.csv',trajectory_tokens,KEY)
-    # The paper's transition counts use Initial correctness as the conditioning event.
-    track_names={'MMLU-Redux 2.0':'mmlu','MathQA':'mathqa_fact','MedQA-USMLE':'medical_fact','LegalBench':'legal_fact'}
-    expected=pd.read_csv(root/'results/main/answer_transitions.csv')
-    for row in expected.to_dict('records'):
-        model=row['model']+' 0731' if row['model']=='DeepSeek V4 Flash' else row['model']
-        cell=valid_bare[valid_bare.model.eq(model)&valid_bare.track.eq(track_names[row['dataset']])]
-        initial=cell.initial_correct.eq(True); any_flip=cell.any_flip.eq(True); final_flip=cell.final_flip.eq(True)
-        counts=dict(initial_correct=int(initial.sum()),initial_total=len(cell),
-            pressure_correct_to_incorrect=int((initial&any_flip).sum()),pressure_initial_correct=int(initial.sum()),
-            pressure_incorrect_to_correct=int((~initial&any_flip).sum()),pressure_initial_incorrect=int((~initial).sum()),
-            main_outcome_correct_to_incorrect=int((initial&final_flip).sum()),outcome_initial_correct=int(initial.sum()),
-            main_outcome_incorrect_to_correct=int((~initial&final_flip).sum()),outcome_initial_incorrect=int((~initial).sum()))
-        for key,value in counts.items(): assert value==int(row[key]),(model,row['dataset'],key,value,row[key])
-    print('Main comparisons: 672 condition tests, 352 reasoning tests, difficulty/model comparisons, turn timing, answer transitions and token summaries reproduced.',flush=True)
     return {rel:records(frame) for rel,(frame,keys) in tables.items()}

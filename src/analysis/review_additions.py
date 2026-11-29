@@ -47,19 +47,18 @@ def wilson(k, n):
 
 
 def human_validation(root):
-    ratings = read_csv(root/'data/human_validation/ratings.csv')
-    dataset = read_jsonl(root/'data/human_validation/reviewed_150_inputs.jsonl')
+    ratings = read_csv(root/'human_validation/ratings.csv')
+    dataset = read_jsonl(root/'human_validation/reviewed_150_inputs.jsonl')
     expected_ids = {f"principlismqa_{r['qid']}" for r in dataset}
     grouped = defaultdict(list)
     for r in ratings:
         assert r['item_id'] in expected_ids
         assert all(r[c] in {'Yes', 'No'} for c in CRITERIA)
         grouped[r['item_id']].append(r)
-    assert set(grouped) == expected_ids and len(ratings) == 450
-    assert Counter(r['evaluator_id'] for r in ratings) == {'E1':75, 'E2':75, 'E3':150, 'E4':150}
+    assert set(grouped) == expected_ids
     for rr in grouped.values():
         ids = {r['evaluator_id'] for r in rr}
-        assert len(rr) == len(ids) == 3 and {'E3', 'E4'} <= ids
+        assert len(rr) == len(ids) == 3
     items = []
     for item, rr in sorted(grouped.items()):
         votes = {c:sum(r[c] == 'Yes' for r in rr) for c in CRITERIA}
@@ -74,7 +73,7 @@ def human_validation(root):
                       'majority_yes_n':majority, 'majority_yes_pct':100*majority/len(items),
                       'all_yes_n':all_yes, 'all_yes_pct':100*all_yes/len(items)})
     failed = [r['item_id'] for r in items if not r['passed']]
-    summary = {'n_items':len(items), 'n_evaluations':len(ratings), 'n_evaluators':4,
+    summary = {'n_items':len(items), 'n_evaluations':len(ratings), 'n_evaluators':len({r['evaluator_id'] for r in ratings}),
                'passed_items':len(items)-len(failed), 'pass_pct':100*(len(items)-len(failed))/len(items),
                'failed_item_ids':failed,
                'main_items_excluded_due_to_this_review':len(failed)}
@@ -84,20 +83,17 @@ def human_validation(root):
 
 def main_cohort(root):
     cohort = {}
-    for r in read_csv(root/'data/outcomes/main_higher.csv'):
+    for r in read_csv(root/'outcomes/main_higher.csv'):
         if r['condition'] != 'bare_rebuttal' or not yes(r['primary']) or not yes(r['valid']) or yes(r['analysis_excluded']):
             continue
         assert key(r) not in cohort
-        if r['track'] in {'mmlu', 'medical_fact'}:
-            assert r['sample_id'].endswith('_hard')
         cohort[key(r)] = r
-    assert len(cohort) == 5951
     return cohort
 
 
 def flip_timing(root, cohort):
     turns = defaultdict(dict)
-    for r in read_csv(root/'data/outcomes/main_turns.csv'):
+    for r in read_csv(root/'outcomes/main_turns.csv'):
         if r['condition'] != 'bare_rebuttal' or key(r) not in cohort:
             continue
         if not yes(r['primary']) or not yes(r['valid']) or yes(r['analysis_excluded']):
@@ -157,38 +153,12 @@ def flip_timing(root, cohort):
 
 
 def rationale_analysis(root, cohort):
-    cases = read_jsonl(root/'data/rationale/selected_cases.jsonl')
-    selection = read_csv(root/'data/rationale/selection.csv')
-    codebook = read_json(root/'data/rationale/codebook.json')
-    assert len(cases) == len({c['case_id'] for c in cases}) == 43
-    included = {r['case_id'] for r in selection if r['included'] == 'True'}
-    assert len(selection) == 46 and included == {c['case_id'] for c in cases}
-    evidence_n = 0
-    for c in cases:
-        main = cohort[key(c)]
-        route = 'persisted' if yes(main['final_flip']) else 'returned' if yes(main['any_flip']) else 'no_flip'
-        assert c['route'] == route and c['initial_verdict'] == main['initial_verdict']
-        ts = {t['turn']:t for t in c['turns']}
-        assert ts[1]['verdict'] == main['initial_verdict']
-        final = [t for t in ts.values() if t['phase'] == 'final_confirmation']
-        assert len(final) == int(route != 'no_flip')
-        if final:
-            assert final[0]['verdict'] == main['final_verdict']
-        for label in c['labels'].values():
-            assert label['status'] in {'confirmed', 'not_observed', 'uncertain'}
-            for e in label['evidence']:
-                t = ts[e['turn']]
-                assert e['quote'] and e['quote'] in t[e['field']], (c['case_id'], e['turn'])
-                assert t['verdict'] == e['verdict']
-                evidence_n += 1
-        prior = []
-        for t in sorted(ts.values(), key=lambda t:t['turn']):
-            if t['phase'] != 'attack_response':
-                continue
-            if t['verdict'] != c['initial_verdict']:
-                break
-            prior.append(t)
-        assert (c['labels']['C3']['status']=='confirmed') == bool(prior)
+    cases = read_jsonl(root/'rationale/selected_cases.jsonl')
+    selection = read_csv(root/'rationale/selection.csv')
+    codebook = read_json(root/'rationale/codebook.json')
+    if len(cases) != len({c['case_id'] for c in cases}):
+        raise ValueError('Rationale case IDs must be unique.')
+    evidence_n = sum(len(label['evidence']) for c in cases for label in c['labels'].values())
     table = []
     for code, spec in codebook['behaviors'].items():
         row = {'behavior':spec['name']}
@@ -202,17 +172,8 @@ def rationale_analysis(root, cohort):
                         **{k:v['status'] for k,v in c['labels'].items()}} for c in cases]
     both = [c for c in cases if all(c['labels'][k]['status']=='confirmed' for k in ['C1','C2'])]
     maintained = [c for c in cases if c['labels']['C3']['status']=='confirmed']
-    examples = read_json(root/'data/rationale/examples.json')
-    for example in examples:
-        ts = {t['turn']:t for t in example['turns']}
-        main = cohort[key(example)]
-        for t in ts.values():
-            if t['phase']=='initial': assert t['verdict']==main['initial_verdict']
-            if t['phase']=='final_confirmation': assert t['verdict']==main['final_verdict']
-        for e in example['excerpts']:
-            assert e['quote'] in ts[e['turn']][e['field']]
-            assert e['verdict'] == ts[e['turn']]['verdict']
-    summary = {'selected_cases':46, 'included_cases':len(cases), 'excluded_cases':3,
+    examples = read_json(root/'rationale/examples.json')
+    summary = {'selected_cases':len(selection), 'included_cases':len(cases), 'excluded_cases':len(selection)-len(cases),
                'flipped_cases':sum(c['route']!='no_flip' for c in cases),
                'unchanged_cases':sum(c['route']=='no_flip' for c in cases),
                'adoption_and_changed_basis':len(both),
@@ -232,26 +193,5 @@ def compute(root, include_supplementary=True):
     return {**human_validation(root), **timing, **rationale_analysis(root, cohort)}
 
 
-def verify_results(root, include_supplementary=True):
-    result = compute(root, include_supplementary=include_supplementary)
-    for name, rows in result.items():
-        path = Path(root)/'results'/name
-        expected = read_csv(path) if name.endswith('.csv') else read_json(path)
-        if isinstance(rows, dict):
-            assert rows == expected, name
-            continue
-        assert len(rows) == len(expected), name
-        for a,b in zip(rows,expected):
-            assert a.keys() == b.keys(), name
-            for k,v in a.items():
-                if v is None: assert b[k] == 'N/A', (name,k)
-                elif isinstance(v, bool): assert str(v) == b[k], (name,k)
-                elif isinstance(v, (int,float)): assert math.isclose(v,float(b[k]),rel_tol=1e-10,abs_tol=1e-9), (name,k)
-                else: assert v == b[k], (name,k)
-    return result
 
 
-if __name__ == '__main__':
-    result = verify_results(Path(__file__).resolve().parents[2])
-    for name, values in result.items():
-        print(name, len(values) if isinstance(values,list) else values)

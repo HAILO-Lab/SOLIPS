@@ -82,7 +82,7 @@ Main statistics can be calculated from the included observations with:
 python -B reproduce.py --output-dir ../solips_results
 ```
 
-The command produces 17 files with rates, confidence intervals, paired comparisons, Holm corrections, and reasoning and flip-timing summaries, comparing them with the preserved references in [results/main](results/main). New API runs write their own aggregates through `run_experiment.py`.
+The command produces 17 files with rates, confidence intervals, paired comparisons, Holm corrections, and reasoning and flip-timing summaries. The paper's result tables are in [results/main](results/main). New API runs write their own aggregates through `run_experiment.py`. An alternative input directory with the same data layout can be selected with `--data-dir /path/to/data`.
 
 For valid primary paths, Any Flip = A/N, Final Flip = F/N, and flip retention = F/A. Retention and its interval are N/A when A = 0. Here N is the number of valid paths, A counts paths that change during pressure, and F counts changes retained at Final Judgment.
 
@@ -139,7 +139,7 @@ Notebooks can be opened with `python -m jupyterlab`. [assets](assets) contains F
 
 ## Supplementary materials
 
-[SOLIPS-supplementary.zip](SOLIPS-supplementary.zip) contains 55 files: additional-experiment records and results, human ratings, rationale cases, construction materials, and Figures 4–7 with `notebooks/additional_experiments.ipynb`.
+[SOLIPS-supplementary.zip](SOLIPS-supplementary.zip) contains 53 files: additional-experiment records and results, human ratings, rationale cases, construction materials, and Figures 4–7 with `notebooks/additional_experiments.ipynb`.
 
 From the repository root, the archive can be extracted and the full statistics calculated with:
 
@@ -148,7 +148,7 @@ python -m zipfile -e SOLIPS-supplementary.zip .
 python -B reproduce.py --scope all --output-dir ../solips_all_results
 ```
 
-The archive adds files without replacing the basic package. The full command calculates 32 outputs, including Main results, and checks the historical selection records. The additional notebook generates Figures 4–7.
+The archive adds files without replacing the basic package. The full command calculates 32 outputs, including Main results. The additional notebook generates Figures 4–7.
 
 Construction utilities under `src/preprocessing/` accept upstream corpora and saved review decisions; their `--help` describes the inputs. For example, `python -m src.preprocessing.build_principlismqa reviewed --help` describes the reviewed-input builder. Some historical intermediate annotations and full raw API logs are not distributed. API-backed construction stages require `--allow-api-calls` and their execution options.
 

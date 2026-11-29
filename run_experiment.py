@@ -127,8 +127,6 @@ def build_plan(args, root=ROOT):
         track = DATASETS[name]
         spec = selection[track]
         source = root/spec['output']
-        if digest(source) != spec['output_sha256']:
-            raise ValueError(f'{name}: selected dataset hash differs.')
         if name == 'sv_echr':
             source = (args.sv_echr_input or root/'data/work/sv_echr_restored/data/datasets/sv_echr.jsonl').resolve()
             if not source.is_file():

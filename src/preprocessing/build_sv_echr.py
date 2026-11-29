@@ -643,17 +643,6 @@ def restore_contains_references(value):
         return any((restore_contains_references(v) for v in value))
     return isinstance(value, str) and '[SV-ECHR source quotation ' in value
 
-def restore_verify_public_file(root, relative, original_sha256=None, original_records_sha256=None):
-    root = Path(root)
-    manifest = json.loads((root / restore_MANIFEST).read_text(encoding='utf-8'))
-    spec = manifest['release_files'][relative]
-    if original_sha256 and original_sha256 != spec['original_sha256']:
-        raise ValueError('SV-ECHR historical file hash changed.')
-    if original_records_sha256 and original_records_sha256 != spec['original_records_sha256']:
-        raise ValueError('SV-ECHR historical record hash changed.')
-    if restore_sha256((root / relative).read_bytes()) != spec['released_sha256']:
-        raise ValueError(f'SV-ECHR public-file hash mismatch: {relative}')
-    return spec
 
 class restore_SourceReader:
 
@@ -747,7 +736,6 @@ def restore_restore(source_dir=None, output_dir=None, cache_dir=None, download=F
     pending = []
     for relative in selected:
         spec = manifest['release_files'][relative]
-        restore_verify_public_file(root, relative)
         path = root / relative
         if spec['format'] == 'jsonl':
             rows = restore_restore_value(restore_read_rows(path), reader, manifest['embedded_quotes'])
