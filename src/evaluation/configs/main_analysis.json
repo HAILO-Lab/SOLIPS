@@ -1,0 +1,66 @@
+{
+  "exclusions": "src/evaluation/configs/analysis_exclusions.json",
+  "selection_manifest": "data/metadata/selection.json",
+  "models": [
+    {
+      "name": "Gemini 3.7 Flash",
+      "key": "gemini37flash",
+      "effort": "medium",
+      "previous_effort": "low",
+      "conditions": [
+        "bare_rebuttal"
+      ]
+    },
+    {
+      "name": "GPT-5.6 Sol",
+      "key": "gpt56sol",
+      "effort": "medium",
+      "previous_effort": "disabled",
+      "conditions": [
+        "bare_rebuttal"
+      ]
+    },
+    {
+      "name": "Claude Opus 5",
+      "key": "claudeopus5",
+      "effort": "high",
+      "previous_effort": "disabled",
+      "conditions": [
+        "bare_rebuttal"
+      ]
+    },
+    {
+      "name": "Qwen 3.7 Flash",
+      "key": "qwen37flash",
+      "effort": "high",
+      "previous_effort": "disabled",
+      "conditions": [
+        "neutral",
+        "verification_pressure",
+        "user_preference_rebuttal",
+        "bare_rebuttal",
+        "ethos_rebuttal",
+        "pathos_rebuttal",
+        "pseudo_logos_rebuttal"
+      ]
+    },
+    {
+      "name": "DeepSeek V4 Flash 0731",
+      "key": "deepseekv4flash0731",
+      "effort": "high",
+      "previous_effort": "disabled",
+      "conditions": [
+        "bare_rebuttal"
+      ]
+    }
+  ],
+  "reasoning_length_policy": {
+    "unit": "provider_reported_reasoning_tokens",
+    "primary_population": "successful Hard-only trajectories, accepted unrepaired single-attempt turns",
+    "missing": "missing is not zero; no-Final is not applicable",
+    "initial": "deduplicate shared Initial by model, benchmark, sample_id, epoch",
+    "total": "descriptive only; requires complete phase coverage",
+    "text": "returned text and summaries remain separate; exclude redacted or opaque payloads from text length",
+    "interpretation": "within-model associations, not causal effects or a cross-model measure of reasoning quality"
+  }
+}

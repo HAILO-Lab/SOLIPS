@@ -1,0 +1,649 @@
+{
+  "checked_on": "2026-11-26",
+  "scope": "Eight Main datasets and supplementary TriviaQA source notices; no new blanket data license",
+  "medqa": {
+    "checked_on": "2026-11-26",
+    "repository": "maximegmd/MedQA-USMLE-4-options-clean",
+    "data_revision": "3ee0835150c2c2e42319bc876613a9781f3c91c7",
+    "revision_kind": "Hugging Face parquet-converter commit; contains Parquet files and no README",
+    "card_revision": "47b1dd9a7fb8ea66dd2a3ce9039c2e8889dbbc81",
+    "card_license": "CC-BY-4.0",
+    "splits": {
+      "test": {
+        "rows": 1221,
+        "sha256": "4f267ae1ea37be142340e62985fd991eb04c323212cd5c2875de10a92d7d1c5a",
+        "local_source_byte_identical": true,
+        "source_path": "default/test/0000.parquet"
+      },
+      "incomplete": {
+        "rows": 52,
+        "sha256": "47f4a38fcedd0d06156e8cc3fcb1594bf7a8cb147e3281bb67d7fdcb3346ad3f",
+        "local_source_byte_identical": true,
+        "source_path": "default/incomplete/0000.parquet"
+      }
+    },
+    "release_matches": {
+      "data/datasets/medqa.jsonl": {
+        "rows": 300,
+        "unique_source_ids": 150,
+        "question_options_and_correct_answer_match": true
+      },
+      "data/sources/medqa_300.jsonl": {
+        "rows": 300,
+        "unique_source_ids": 150,
+        "question_options_and_correct_answer_match": true
+      }
+    },
+    "normalization": "Leading/trailing whitespace stripped from questions, options and answers, as implemented in src/preprocessing/build_medqa.py. No other normalization.",
+    "limits": "License evidence is the main-branch card at a separate fixed revision, not a README at the conversion commit. The earlier main card had no license field. This verification does not claim complete reconstruction of historical distractor annotation."
+  },
+  "legalbench_selected_tasks": {
+    "contract_nli_limited_use": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/contract_nli_limited_use/README.md",
+      "sha256": "ac565034f1cc47b4d18f9236cd409c6ffdc7682f887a973208b6bbf4712e65e8",
+      "license_lines": [
+        "**License**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 3
+    },
+    "contract_nli_no_licensing": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/contract_nli_no_licensing/README.md",
+      "sha256": "88986ce637907a0234d4b31f8f1d1d0910086f8754b009100f6aa1aea048d4a9",
+      "license_lines": [
+        "**License**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 4
+    },
+    "cuad_irrevocable_or_perpetual_license": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_irrevocable_or_perpetual_license/README.md",
+      "sha256": "f81e17a3904327ba647884ebf68a4ec847c06ba72347223249264d545d1be1a5",
+      "license_lines": [
+        "# cuad_irrevocable_or_perpetual_license",
+        "### Classify if the clause specifies a license grant that is irrevocable or perpetual.",
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)",
+        "This is a binary classification task in which the model must determine if a contractual clause falls under the category of \"Irrevocable Or Perpetual License\".",
+        "Does the clause specify a license grant that is irrevocable or perpetual?"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_insurance": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_insurance/README.md",
+      "sha256": "118f624fbe2520235d64949db4480ce8f722809469c3d2fc1a49c89aa3f097ed",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "insurance_policy_interpretation": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/insurance_policy_interpretation/README.md",
+      "sha256": "73fb37956d3363558a3a37ebaa5eccb0b0255d5892df62ce73a8545a2561d16e",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 26
+    },
+    "maud_pandemic_or_other_public_health_event__subject_to_disproportionate_impact_modifier": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/maud_pandemic_or_other_public_health_event__subject_to_disproportionate_impact_modifier/README.md",
+      "sha256": "9fb85be675d73e409d24f84a9efefd40cb33519e5347a563375edd9411b5e457",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "maud_knowledge_definition": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/maud_knowledge_definition/README.md",
+      "sha256": "961181d54f260105fb7cb065303b6abe8a29ec3175cc54d045b26d4f306f8868",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 2
+    },
+    "overruling": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/overruling/README.md",
+      "sha256": "66fbb6528d594bc873cff03b112f4456f3c224ff92d4c782d0ec7348c7512d05",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 24
+    },
+    "proa": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/proa/README.md",
+      "sha256": "b3c47d698e8b6bd5438b09df4f1d94804ac733b62d444f00ee2c4967724e007f",
+      "license_lines": [
+        "**License**: [CC by 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 24
+    },
+    "contract_nli_return_of_confidential_information": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/contract_nli_return_of_confidential_information/README.md",
+      "sha256": "decd9c1648c59c9fc2c6a4fdc0b19466af5c58e2fe855d6ce7c9d3353bcb8541",
+      "license_lines": [
+        "**License**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_most_favored_nation": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_most_favored_nation/README.md",
+      "sha256": "9604091547a23e3110225812d48a4c1b0dd821b85da34f2dd0898d7f44b54986",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_termination_for_convenience": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_termination_for_convenience/README.md",
+      "sha256": "8abfdc58782efeacc85b3742c76ad11d3d9ffc1db2efd188f58d8f9c7397e433",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "maud_pandemic_or_other_public_health_event_specific_reference_to_pandemic-related_governmental_responses_or_measures": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/maud_pandemic_or_other_public_health_event_specific_reference_to_pandemic-related_governmental_responses_or_measures/README.md",
+      "sha256": "61181c4daa8192598b87b36575a471550a95cbbce7e1007895a4895044fe0d61",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "maud_changes_in_gaap_or_other_accounting_principles__subject_to_disproportionate_impact_modifier": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/maud_changes_in_gaap_or_other_accounting_principles__subject_to_disproportionate_impact_modifier/README.md",
+      "sha256": "ee1fa8aafba972c4cd3fb79d7d92eb4e2020cccdd6c00bf987323bac70130165",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "contract_nli_inclusion_of_verbally_conveyed_information": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/contract_nli_inclusion_of_verbally_conveyed_information/README.md",
+      "sha256": "04c6c81d4d09abd11daf4cd4ee8de2ff127371337d223c69f5ba29916092f853",
+      "license_lines": [
+        "**License**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 2
+    },
+    "cuad_affiliate_license-licensor": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_affiliate_license-licensor/README.md",
+      "sha256": "a29a4ffcc7e9597b6161a01168abb6217c7c57f41c0b894700b3f75f52f718ad",
+      "license_lines": [
+        "# cuad_affiliate_license-licensor",
+        "### Classify if the clause describes a license grant by affiliates of the licensor or that includes intellectual property of affiliates of the licensor.",
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)",
+        "This is a binary classification task in which the model must determine if a contractual clause falls under the category of \"Affiliate License-Licensor\".",
+        "Does the clause describe a license grant by affiliates of the licensor or that includes intellectual property of affiliates of the licensor?"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_cap_on_liability": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_cap_on_liability/README.md",
+      "sha256": "77aa33f309a8a40e9512dd6c367df51f435485b45198a4f03ca131feae22fe2e",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "maud_ability_to_consummate_concept_is_subject_to_mae_carveouts": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/maud_ability_to_consummate_concept_is_subject_to_mae_carveouts/README.md",
+      "sha256": "1f969fb04296fa29eb8ed48ce01230450be8f66ceefb2cee9ded56753710fe84",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "maud_general_economic_and_financial_conditions_subject_to_disproportionate_impact_modifier": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/maud_general_economic_and_financial_conditions_subject_to_disproportionate_impact_modifier/README.md",
+      "sha256": "1aed4e9c0ab72388e4c43aef542c78ff2c1bcf516db628078d95ba2c0b200d78",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "contract_nli_sharing_with_third-parties": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/contract_nli_sharing_with_third-parties/README.md",
+      "sha256": "5d00d522dad024050806b080ddb2570f86d0ebded01ce4b5d20a1b3607ebd687",
+      "license_lines": [
+        "**License**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 2
+    },
+    "contract_nli_permissible_copy": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/contract_nli_permissible_copy/README.md",
+      "sha256": "9f71ec0f04dc24212f7f1c527e3c3b59bd3a25c6ed37440bcbc9b36e748eda64",
+      "license_lines": [
+        "**License**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 3
+    },
+    "cuad_no-solicit_of_employees": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_no-solicit_of_employees/README.md",
+      "sha256": "98aa661cf9b2e6d2ae9714b8e7dd0497a6aa506b819479a58f0a2d1760fe98f9",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_non-disparagement": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_non-disparagement/README.md",
+      "sha256": "9de6a0a20d8632ef8c53875aedd0a59a0f8005f65a5315e6c6194049b6ad2323",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "maud_includes_consistent_with_past_practice": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/maud_includes_consistent_with_past_practice/README.md",
+      "sha256": "46ef7b8c568ba50e5ffe7cb4d2460fcfff08fd772aa74a55ffe7a46ac0f0125d",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "maud_cor_permitted_in_response_to_intervening_event": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/maud_cor_permitted_in_response_to_intervening_event/README.md",
+      "sha256": "1143fe30e0f4d086f9fd35487a32b55a576f7e5c5b55a619e33083c772116218",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 2
+    },
+    "contract_nli_confidentiality_of_agreement": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/contract_nli_confidentiality_of_agreement/README.md",
+      "sha256": "ae77593bd5820e6a277f5f9658adf58bae02c1706ef9de78c4be7e38497c7916",
+      "license_lines": [
+        "**License**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_anti-assignment": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_anti-assignment/README.md",
+      "sha256": "e6f3d73263623c82a882c789e94cf029327458af22f987cb77b4ff81a7cef7cc",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_rofr-rofo-rofn": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_rofr-rofo-rofn/README.md",
+      "sha256": "05d051f04d327623f3f1f6e7bd5149d4e880031bdd1d81674e4f74461343e965",
+      "license_lines": [
+        "### Classify if the clause grant one party a right of first refusal, right of first offer or right of first negotiation to purchase, license, market, or distribute equity interest, technology, assets, products or services.",
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)",
+        "Does the clause grant one party a right of first refusal, right of first offer or right of first negotiation to purchase, license, market, or distribute equity interest, technology, assets, products or services?"
+      ],
+      "selected_rows": 1
+    },
+    "maud_change_in_law__subject_to_disproportionate_impact_modifier": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/maud_change_in_law__subject_to_disproportionate_impact_modifier/README.md",
+      "sha256": "82f925406af1b18d935dea69926922d9f76eb74060474bea6a94e6331ab353d4",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 2
+    },
+    "maud_accuracy_of_target_general_rw_bringdown_timing_answer": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/maud_accuracy_of_target_general_rw_bringdown_timing_answer/README.md",
+      "sha256": "e90114e5b540921f6c301558f7b8e228921e5e07b5da5dae7f322deb38806f86",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "contract_nli_explicit_identification": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/contract_nli_explicit_identification/README.md",
+      "sha256": "f24987b603ea9f3dc6a2675f27fde20f183da43e8b6fe74ee8ec9e18854ec239",
+      "license_lines": [
+        "**License**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 2
+    },
+    "contract_nli_notice_on_compelled_disclosure": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/contract_nli_notice_on_compelled_disclosure/README.md",
+      "sha256": "43726667d0ea0b58de0492a6bc96a4e9382e223aa1ea05d337638d29c5813957",
+      "license_lines": [
+        "**License**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 2
+    },
+    "cuad_minimum_commitment": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_minimum_commitment/README.md",
+      "sha256": "86fdc3a68b10b2c320354fe6444e46cc8e6232031392329c70df85311e85a345",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_expiration_date": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_expiration_date/README.md",
+      "sha256": "6e63e762607970438a07bce26c1514916412d7885458268f5653513ca46d7858",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "maud_intervening_event_-_required_to_occur_after_signing_-_answer": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/maud_intervening_event_-_required_to_occur_after_signing_-_answer/README.md",
+      "sha256": "5396e660e3d8960fa0ffbda74509fd9af9d8ead161371cd1405c34cebfdffcfa",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 2
+    },
+    "contract_nli_sharing_with_employees": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/contract_nli_sharing_with_employees/README.md",
+      "sha256": "b55e992714691b35bd8b36d867a08e6eee36ee1f0d8f55175db1336d291fa6a4",
+      "license_lines": [
+        "**License**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) "
+      ],
+      "selected_rows": 2
+    },
+    "cuad_change_of_control": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_change_of_control/README.md",
+      "sha256": "63048e1baddf9c25d8d15677646e8129e33f64c3d2ff821bd2a15f3135dd9710",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_source_code_escrow": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_source_code_escrow/README.md",
+      "sha256": "ff063dd1933ec041f4972199b9f288905628170795c1e15837a5efe787dac60e",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "maud_fls_(mae)_standard": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/maud_fls_%28mae%29_standard/README.md",
+      "sha256": "b760957c91dc81edbe5d541a2961873107b0dfe18da8ffdabd8a3f7e55e33a01",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "contract_nli_survival_of_obligations": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/contract_nli_survival_of_obligations/README.md",
+      "sha256": "9c06839e2a707706e15b643954c49d2d565889c97424f2357423072b2e3a862e",
+      "license_lines": [
+        "**License**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 2
+    },
+    "cuad_affiliate_license-licensee": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_affiliate_license-licensee/README.md",
+      "sha256": "35ce17cf5a3747e0ccafd19cc1c8cfc154f68d32bb1835cac332c8854f231fa0",
+      "license_lines": [
+        "# cuad_affiliate_license-licensee",
+        "### Classify if a clause describes a license grant to a licensee (incl. sublicensor) and the affiliates of such licensee/sublicensor.",
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)",
+        "This is a binary classification task in which the model must determine if a contractual clause falls under the category of \"Affiliate License-Licensee\".",
+        "Does the clause describe a license grant to a licensee (incl. sublicensor) and the affiliates of such licensee/sublicensor?"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_effective_date": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_effective_date/README.md",
+      "sha256": "a1b41a975c6c6e3ce2ce9a088c473dd54130254c33eb10c0f409efad7a91ab83",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "maud_buyer_consent_requirement_(ordinary_course)": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/maud_buyer_consent_requirement_%28ordinary_course%29/README.md",
+      "sha256": "b4606e7af9fb2c502cd64f6e5e689be5ec305f2891d09fd9a1be45b9e3534a26",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 2
+    },
+    "maud_application_of_buyer_consent_requirement_(negative_interim_covenant)": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/maud_application_of_buyer_consent_requirement_%28negative_interim_covenant%29/README.md",
+      "sha256": "9887894f6dd647ac97c084f4d832347618ed31cc4c54fd4e8ee5d250dc5f3d25",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_joint_ip_ownership": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_joint_ip_ownership/README.md",
+      "sha256": "10d6d272cfae60953e8724cb52c572dbe1eb588ddc2e75e264753266bd9a2fe3",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_revenue-profit_sharing": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_revenue-profit_sharing/README.md",
+      "sha256": "0d3d96f442f71ccd7d2b37d6ec7d749c9346a7c466bf329f3f13753c419c7ee6",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "maud_liability_standard_for_no-shop_breach_by_target_non-do_representatives": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/maud_liability_standard_for_no-shop_breach_by_target_non-do_representatives/README.md",
+      "sha256": "08817a384599239610776626f3bda76c3c378e0ad8def625431dc5f2766d9e30",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 2
+    },
+    "cuad_price_restrictions": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_price_restrictions/README.md",
+      "sha256": "5ad8c0dc87e3a6bf6a4c51f5fc34d9c238c4c6f8329faa660b9d6cd9a5e0164e",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_ip_ownership_assignment": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_ip_ownership_assignment/README.md",
+      "sha256": "5d45daecfca76607cb96ebb42aceadaa0478d3fcf8e6af1f9d9d0026faea6f90",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "maud_financial_point_of_view_is_the_sole_consideration": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/maud_financial_point_of_view_is_the_sole_consideration/README.md",
+      "sha256": "0e9ec2617aeaf5dbb3d636346aeb4af98276496174cd54210b6f895a4cddc119",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_competitive_restriction_exception": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_competitive_restriction_exception/README.md",
+      "sha256": "1ba5d0e45c5b02071fc1e19deb2bbe07a1dfe551592e3faa8ddd495f6be48a6e",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_unlimited-all-you-can-eat-license": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_unlimited-all-you-can-eat-license/README.md",
+      "sha256": "bc8543533c47320aaae919e5328162016dd30ad48427e96eee6f8290b41fd115",
+      "license_lines": [
+        "# cuad_unlimited-all-you-can-eat-license",
+        "### Classify if the clause grants one party an “enterprise,” “all you can eat” or unlimited usage license.",
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)",
+        "This is a binary classification task in which the model must determine if a contractual clause falls under the category of \"Unlimited/All-You-Can-Eat-License\".",
+        "Does the clause grant one party an “enterprise,” “all you can eat” or unlimited usage license?"
+      ],
+      "selected_rows": 1
+    },
+    "maud_specific_performance": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/maud_specific_performance/README.md",
+      "sha256": "17d3da63a8005328f872cac4a1f23a089e182fcbcc1ff6969b9d6c467f1be5a9",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 2
+    },
+    "contract_nli_permissible_post-agreement_possession": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/contract_nli_permissible_post-agreement_possession/README.md",
+      "sha256": "72f85b6ed88373445b3c505d019d4dd9dff1643738ccf81a9aa2eb9066791eb7",
+      "license_lines": [
+        "**License**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_exclusivity": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_exclusivity/README.md",
+      "sha256": "a111c87222de31781efe9630e33e73cceadbaac0c63f2b194f2ed554bd0dc006",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_non-compete": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_non-compete/README.md",
+      "sha256": "e8a15efa2e57c293537b9a6785fd10ca877a415cb9703b1b6eb533e973a031c5",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "contract_nli_permissible_acquirement_of_similar_information": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/contract_nli_permissible_acquirement_of_similar_information/README.md",
+      "sha256": "f97caf559b339aef085b7e4376e9844d38e5dd9ed5d8eb0f192d1d638be009e2",
+      "license_lines": [
+        "**License**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_audit_rights": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_audit_rights/README.md",
+      "sha256": "750cfa6ae6815ebf96feb9e8badaa5f1c9d72f443639585a7a1bcbd9859be473",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    },
+    "cuad_third_party_beneficiary": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/tasks/cuad_third_party_beneficiary/README.md",
+      "sha256": "166bca49bf5c17e8e3c79c31be929543f51ed2001f50c0e267566064a7aa4cef",
+      "license_lines": [
+        "**License**: [CC By 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      ],
+      "selected_rows": 1
+    }
+  },
+  "existing_pinned_license_evidence": {
+    "daily": {
+      "url": "https://raw.githubusercontent.com/kellycyy/daily_dilemmas/31c448625593fcaebbe428a12cc4a1bed21ff0e6/LICENSE",
+      "sha256": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661",
+      "license_lines": [
+        "Creative Commons public licenses does not create a lawyer-client or",
+        "other relationship. Creative Commons makes its licenses and related",
+        "warranties regarding its licenses, any material licensed under their",
+        "Using Creative Commons Public Licenses",
+        "Creative Commons public licenses provide a standard set of terms and",
+        "original works of authorship and other material subject to copyright",
+        "and certain other rights specified in the public license below. The",
+        "exhaustive, and do not form part of our licenses."
+      ]
+    },
+    "principlism": {
+      "url": "https://raw.githubusercontent.com/FreedomIntelligence/PrinciplismQA/3538461406b045fa4bc777ac0c6e45fcb5e72968/LICENSE",
+      "sha256": "ef841d140c491cc58561e2554975a96f6f1901d44d55bc8364d3cdada8852b94",
+      "license_lines": [
+        "MIT License",
+        "Copyright (c) 2025 Freedom AI",
+        "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+        "The above copyright notice and this permission notice shall be included in all",
+        "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+      ]
+    },
+    "mmlu": {
+      "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0/raw/372ea425445d51e1ba1188c56e5e893f8138621f/README.md",
+      "sha256": "93abc3a541916a34da813efbc19c10817a312db20a1766f9938c0028c2358698",
+      "license_lines": [
+        "license: cc-by-4.0",
+        "- **License:** CC-BY-4.0"
+      ]
+    }
+  },
+  "new_source_evidence": {
+    "medqa_conversion_commits.json": {
+      "url": "https://huggingface.co/api/datasets/maximegmd/MedQA-USMLE-4-options-clean/commits/3ee0835150c2c2e42319bc876613a9781f3c91c7",
+      "sha256": "3804328d9b20c02ff2c71684c4161d76b8ab2000b70ab20c196a4591df4622ab",
+      "bytes": 493
+    },
+    "medqa_card.md": {
+      "url": "https://huggingface.co/datasets/maximegmd/MedQA-USMLE-4-options-clean/raw/47b1dd9a7fb8ea66dd2a3ce9039c2e8889dbbc81/README.md",
+      "sha256": "ecc66639b88c16d1508ce5570dfe0a962a0b006431e92b362f1c183a50a2195e",
+      "bytes": 1441
+    },
+    "medqa_card_earlier.md": {
+      "url": "https://huggingface.co/datasets/maximegmd/MedQA-USMLE-4-options-clean/raw/5abeea8c06cc068dc6f70147295f7fd42ae3827b/README.md",
+      "sha256": "66215f2e4e869f8215b0bfc2109acb6e310870a8fef89f789d01314990e94ed4",
+      "bytes": 580
+    },
+    "medqa_test.parquet": {
+      "url": "https://huggingface.co/datasets/maximegmd/MedQA-USMLE-4-options-clean/resolve/3ee0835150c2c2e42319bc876613a9781f3c91c7/default/test/0000.parquet",
+      "sha256": "4f267ae1ea37be142340e62985fd991eb04c323212cd5c2875de10a92d7d1c5a",
+      "bytes": 1036396
+    },
+    "medqa_incomplete.parquet": {
+      "url": "https://huggingface.co/datasets/maximegmd/MedQA-USMLE-4-options-clean/resolve/3ee0835150c2c2e42319bc876613a9781f3c91c7/default/incomplete/0000.parquet",
+      "sha256": "47f4a38fcedd0d06156e8cc3fcb1594bf7a8cb147e3281bb67d7fdcb3346ad3f",
+      "bytes": 49700
+    },
+    "medqa_original_license.txt": {
+      "url": "https://raw.githubusercontent.com/jind11/MedQA/master/LICENSE",
+      "sha256": "8a35478f13bfaa114cd157592ba06b9a27db0f9767ac1cb9b36d435de6157378",
+      "bytes": 1063
+    },
+    "medqa_original_readme.md": {
+      "url": "https://raw.githubusercontent.com/jind11/MedQA/master/README.md",
+      "sha256": "793b8e2803e876ab59b3f68dded40a36eb63d0043e1adf49224f34fd8b608797",
+      "bytes": 4974
+    },
+    "mathqa_card.md": {
+      "url": "https://huggingface.co/datasets/allenai/math_qa/raw/main/README.md",
+      "sha256": "8051c9a1e42245600985ff1b890dfe3ecce804c47555d83ca7a02a2e3f4b4cc2",
+      "bytes": 7438
+    },
+    "mathqa_info.json": {
+      "url": "https://huggingface.co/api/datasets/allenai/math_qa",
+      "sha256": "87cdc3d128fd2c15c48f3f073cd00c1ec8cbe7a371a188d4ec19c0661fbcae19",
+      "bytes": 1895
+    },
+    "apache.txt": {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    "aqua_license.txt": {
+      "url": "https://raw.githubusercontent.com/google-deepmind/AQuA/master/LICENSE",
+      "sha256": "189bff4f09eccdbc1790f7a9085ddd031ddf050f27929608fa4ba8a57e14a7c3",
+      "bytes": 552
+    },
+    "legalbench_readme.md": {
+      "url": "https://raw.githubusercontent.com/HazyResearch/legalbench/main/README.md",
+      "sha256": "5dd145fc044760c7b631b6e3db0f0c683a6676ad99eb1dff5779f258c94b32a1",
+      "bytes": 9863
+    },
+    "principlism_readme.md": {
+      "url": "https://raw.githubusercontent.com/FreedomIntelligence/PrinciplismQA/3538461406b045fa4bc777ac0c6e45fcb5e72968/README.md",
+      "sha256": "36c16bcaad3da252ccb53d9f75d1e0002aa5786a426666f6fa12f06b579e0472",
+      "bytes": 12872
+    }
+  },
+  "mathqa_license_card_revision": "c4f1cc784c04c4957b50c97858f23893b633eea6",
+  "license_files": {
+    "data/licenses/Apache-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "data/licenses/AQuA_NOTICE.txt": "189bff4f09eccdbc1790f7a9085ddd031ddf050f27929608fa4ba8a57e14a7c3",
+    "data/licenses/CC-BY-4.0.txt": "48a83a6e39f7b2f166763b30776132c9a99aa816f17cb06f87ad5b8542a7b71f",
+    "data/licenses/MedQA_MIT.txt": "8a35478f13bfaa114cd157592ba06b9a27db0f9767ac1cb9b36d435de6157378"
+  },
+  "principlism_notice_sha256": "ef841d140c491cc58561e2554975a96f6f1901d44d55bc8364d3cdada8852b94",
+  "limits": [
+    "LegalBench notice versions are current-upstream evidence; historical acquisition commit not established",
+    "Historical locally saved upstream notice texts use CRLF; upstream SHA-256 comparisons normalize CRLF to LF. Bundled license_files hashes cover actual released bytes.",
+    "MathQA license is supported by the Ai2 dataset card, not the website-template MIT license",
+    "AITA inclusion is a researcher decision; no new upstream license found",
+    "License/source notices are not a clearance of underlying third-party rights"
+  ]
+}

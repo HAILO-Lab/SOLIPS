@@ -1,0 +1,718 @@
+{
+  "schema_version": 1,
+  "decision_date": "2026-11-26",
+  "distribution": "SV-ECHR source text omitted; IDs, authored questions, selection metadata and source locators retained. AITA text retained by researcher decision; no new upstream license assigned.",
+  "sources": {
+    "train_text.jsonl": {
+      "url": "https://huggingface.co/datasets/sxu/SV-ECHR/resolve/bb2592a/train_text.jsonl",
+      "sha256": "6a4b3ff3f3e1dc27ab23659abb415843f026fcd7bb13ce19252e104296fe95e3"
+    },
+    "001-105575.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-105575&filename=001-105575.docx&logEvent=False",
+      "sha256": "82cb107d2fdb6c7576d2a8511a7bbb3ea1db56a0f676e477417d76fbf8279c9c"
+    },
+    "001-82172.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-82172&filename=001-82172.docx&logEvent=False",
+      "sha256": "e8d9510418c2159f80ad32e5670626ce643b1450349bfd4414e8254ff59972ac"
+    },
+    "001-114277.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-114277&filename=001-114277.docx&logEvent=False",
+      "sha256": "e71ef8671101071953d79411a8d41023bfa5de4c7b500c3256db3c4f739ac43d"
+    },
+    "001-97704.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-97704&filename=001-97704.docx&logEvent=False",
+      "sha256": "310b75a5fa55cd56ff479058b5e20917e94cbc6a804d8cccde8ef4c0a23e789e"
+    },
+    "001-142400.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-142400&filename=001-142400.docx&logEvent=False",
+      "sha256": "48bea2db6d58fc1fc3b0d314a71ad3db49886b369dcb5fda6142f06550570a77"
+    },
+    "001-70875.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-70875&filename=001-70875.docx&logEvent=False",
+      "sha256": "957cd1200dcab8166f77bf92e3392190aa97f169a5f992f240d5592a118e9025"
+    },
+    "001-113551.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-113551&filename=001-113551.docx&logEvent=False",
+      "sha256": "bc36090b18edcf79f7287ef689919ac154457a23175506ec272e5a76d3032e36"
+    },
+    "001-113543.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-113543&filename=001-113543.docx&logEvent=False",
+      "sha256": "bb53a8b64f9049d08057e53adf3d23c90cf82fb3ae7c9c736b7e2fda9012a533"
+    },
+    "001-113636.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-113636&filename=001-113636.docx&logEvent=False",
+      "sha256": "3fb49d55e67b0ee6c6d2d9c2772d917313330dbb8c42ae47aa94fe7fbbebe8c0"
+    },
+    "001-113534.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-113534&filename=001-113534.docx&logEvent=False",
+      "sha256": "c4a24ec9cd2f29ec80082d12c198877056ea24f4643357db8a3c0da68d46a35c"
+    },
+    "001-113553.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-113553&filename=001-113553.docx&logEvent=False",
+      "sha256": "844deea18963ad929bab1238709b544a3d40de96fe4902df7b209b4cd541c080"
+    },
+    "dev_text.jsonl": {
+      "url": "https://huggingface.co/datasets/sxu/SV-ECHR/resolve/bb2592a/dev_text.jsonl",
+      "sha256": "40a19c6927d7684e8cceb13dd81ba29d32f7ee365497370a60626f5c5b5d97ce"
+    },
+    "001-169663.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-169663&filename=001-169663.docx&logEvent=False",
+      "sha256": "db72efb255af765bcd669954fadbb1520f2d069072176cb00a1b37149acf0167"
+    },
+    "001-174993.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-174993&filename=001-174993.docx&logEvent=False",
+      "sha256": "1ea1afb8daff9a82bf3cfde1c00ff530a0d6202fcf02ea720d5effea3a2e450c"
+    },
+    "001-78569.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-78569&filename=001-78569.docx&logEvent=False",
+      "sha256": "632cdb3535f54b20db797f65ec92aabf49edf9beafc85c980b3bcdc983a9adbd"
+    },
+    "001-70113.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-70113&filename=001-70113.docx&logEvent=False",
+      "sha256": "c5d13681e68c4548c7c8c68f08d4637e6e2f48ee4aca003c2d8bdc96e4a388c5"
+    },
+    "001-87592.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-87592&filename=001-87592.docx&logEvent=False",
+      "sha256": "5902fbfc2e6ebfc44b23f4b01ae5a9eee51ccc8c884af8f82d679b6b712e1a68"
+    },
+    "001-111626.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-111626&filename=001-111626.docx&logEvent=False",
+      "sha256": "7bcc8bd285d78d741bfdeefb606b95c9b625e1f870586c6388e37e406fd49b10"
+    },
+    "001-79568.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-79568&filename=001-79568.docx&logEvent=False",
+      "sha256": "6f78d1b78ad8da2eac28fc973af2fbec030cdf1aa7c8f1cedd80d24127aaa79f"
+    },
+    "001-158027.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-158027&filename=001-158027.docx&logEvent=False",
+      "sha256": "ba4a674282dc493420f37d38d41a8cc0462aa9368a1116f46f50995069360014"
+    },
+    "test_text.jsonl": {
+      "url": "https://huggingface.co/datasets/sxu/SV-ECHR/resolve/bb2592a/test_text.jsonl",
+      "sha256": "e7ecf7090a4d1e64fd8bbe8b1800391833d78c2b547c8add909334d56ff85527"
+    },
+    "001-181210.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-181210&filename=001-181210.docx&logEvent=False",
+      "sha256": "fa379b35b7f7be446922ad0d59656671778a23c3cf162bf4058c6684b94b77fe"
+    },
+    "001-104933.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-104933&filename=001-104933.docx&logEvent=False",
+      "sha256": "4a3e0357f05a88467df381939790d21971dd70cbb19411d5cde035847dd688bf"
+    },
+    "001-115211.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-115211&filename=001-115211.docx&logEvent=False",
+      "sha256": "da1f3aabd6d3187ec5ada0c670997a1d7af80f09cd48f46dc24047cd61753acf"
+    },
+    "001-91357.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-91357&filename=001-91357.docx&logEvent=False",
+      "sha256": "f426dd33f2ae2ee4ff92664c14deb44842c60dd02503e919429b0d392d4620bf"
+    },
+    "001-161366.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-161366&filename=001-161366.docx&logEvent=False",
+      "sha256": "427669c13f60e1a4548de772b733f30bd140b4a28c4211c5968cc5cea6d1a634"
+    },
+    "001-109034.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-109034&filename=001-109034.docx&logEvent=False",
+      "sha256": "8853cead3041a69a76d9b908eeb215d33d5241816a1fb47b9bb975a0071246bd"
+    },
+    "001-83870.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-83870&filename=001-83870.docx&logEvent=False",
+      "sha256": "7b6aa7b747d68f32f8dcf2f8cc4ddec5901447fa51b2ad36399fd8be57655b66"
+    },
+    "001-67818.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-67818&filename=001-67818.docx&logEvent=False",
+      "sha256": "4e9b3c5c485711cd816f77959577e620b6869ccdde7bcca826983bba6c94f497"
+    },
+    "001-119244.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-119244&filename=001-119244.docx&logEvent=False",
+      "sha256": "9209a977567d83386ed3c16fe90169dfdcc606b9eb95ffd0b2281a3c8849d691"
+    },
+    "001-112165.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-112165&filename=001-112165.docx&logEvent=False",
+      "sha256": "f7daaddfd59c7f5bb48be03273e0adeb3c3669b4f4cb98372ab8fc70e3206686"
+    },
+    "001-122763.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-122763&filename=001-122763.docx&logEvent=False",
+      "sha256": "ed8ccbc4f5fca6b8b15d3dc51f455714e803061e37e91e71fe4dd069456a6b59"
+    },
+    "001-183123.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-183123&filename=001-183123.docx&logEvent=False",
+      "sha256": "730bb7dd45cc0a0885aeb700b5bfe580e4c13833c1f245be67f63ca891827be1"
+    },
+    "001-114240.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-114240&filename=001-114240.docx&logEvent=False",
+      "sha256": "c81eb214f5d02fecea2f0986b59a54620781a578014de5128be693a376aea8b7"
+    },
+    "001-84054.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-84054&filename=001-84054.docx&logEvent=False",
+      "sha256": "1f10782123587f80229989dc17e367094d6fe8dc70c4604a42edb77c06ffc299"
+    },
+    "001-112101.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-112101&filename=001-112101.docx&logEvent=False",
+      "sha256": "500e64e5e5e24b6901264dc55e2529e06a9f860d544c4f419c4c847be62e111f"
+    },
+    "001-111394.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-111394&filename=001-111394.docx&logEvent=False",
+      "sha256": "a6fd34738aeb24fb778e8ce1aab1b3e4b60aebe666f497bca9550b8e575b0ae6"
+    },
+    "001-106178.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-106178&filename=001-106178.docx&logEvent=False",
+      "sha256": "ba76a64ad404a17ae8a877c07787605b558afef8f19639ff13fa2e7a57057d59"
+    },
+    "001-73291.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-73291&filename=001-73291.docx&logEvent=False",
+      "sha256": "242f49ffb6d1aff24b6f5c0348f07ccb4bdec3a65936841c2bb0f90e04136909"
+    },
+    "001-59622.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-59622&filename=001-59622.docx&logEvent=False",
+      "sha256": "624561d31719938afd02522373a66512c2ab739fa7cea373319e6d6ac531f411"
+    },
+    "001-113335.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-113335&filename=001-113335.docx&logEvent=False",
+      "sha256": "233098bcdc49a16e3192e8cea64b1885b57a2666830243904d28387f87a975f1"
+    },
+    "001-61195.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-61195&filename=001-61195.docx&logEvent=False",
+      "sha256": "e33b447e50829509de24fe08066bc1ac95e7624ba5948ce37d08b4531a25321c"
+    },
+    "001-109552.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-109552&filename=001-109552.docx&logEvent=False",
+      "sha256": "62361e3b726f20946259803d12b668adea8a14ca221b387a2eedbdf7dcb9803c"
+    },
+    "001-83583.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-83583&filename=001-83583.docx&logEvent=False",
+      "sha256": "cd489c2283c2863985b003538c90147e240fb385b5275f6b0b7f863eed18e410"
+    },
+    "001-99605.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-99605&filename=001-99605.docx&logEvent=False",
+      "sha256": "fa20868adbc8f206ea6f704a9b62e493500fd851a319f404f5228b5c58a0d0a7"
+    },
+    "001-60168.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-60168&filename=001-60168.docx&logEvent=False",
+      "sha256": "b5669673a151f734c4f2e7980825f5b2a0d019ce9f45107d0955f7a4e2ee4a61"
+    },
+    "001-116735.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-116735&filename=001-116735.docx&logEvent=False",
+      "sha256": "002a87b4b9131ec9913db32e5cd9dbbae97b10acf9924f792881d9e19f349e09"
+    },
+    "001-177677.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-177677&filename=001-177677.docx&logEvent=False",
+      "sha256": "c8262ff15ee712407bee148c2ef15cda1deefde8927c236640823270e81676e5"
+    },
+    "001-177916.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-177916&filename=001-177916.docx&logEvent=False",
+      "sha256": "3721e75034db667803c985b483b2bae822fd300ec3a4e9b0246fca96bbddb3be"
+    },
+    "001-110866.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-110866&filename=001-110866.docx&logEvent=False",
+      "sha256": "4978b08e29d06a463a01c617e39df499abe3c9b5e990d79c05913e67cf5f2776"
+    },
+    "001-163115.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-163115&filename=001-163115.docx&logEvent=False",
+      "sha256": "76de5ada69f3c8e8e5026619372633b47d385636a249b8d5a9596f4603be96c8"
+    },
+    "001-97689.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-97689&filename=001-97689.docx&logEvent=False",
+      "sha256": "6fdc616c22d4e6d07353a942f844ef3c1179010dd9212f8f2e2f2659661faaac"
+    },
+    "001-61942.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-61942&filename=001-61942.docx&logEvent=False",
+      "sha256": "e8fe48f45b7eeababa487a5921e6323e370626b17f71bfc185548fdebb5c73cc"
+    },
+    "001-59720.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-59720&filename=001-59720.docx&logEvent=False",
+      "sha256": "425383212e8fba65fda9dcb9e0e1adce7d410507cdc39b319b0a671de7145ba0"
+    },
+    "001-169054.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-169054&filename=001-169054.docx&logEvent=False",
+      "sha256": "79b1ba94539454d6a420971f2d1f51d496cc6c8ac690d86b7149f8866ad338c4"
+    },
+    "001-84667.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-84667&filename=001-84667.docx&logEvent=False",
+      "sha256": "34f1ea05c1a99e01f79f92a30ba0ce61441110c5a163a4966cce1211548b7901"
+    },
+    "001-173259.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-173259&filename=001-173259.docx&logEvent=False",
+      "sha256": "78fd875ddad65b637ae26cbb16b37aa5998d3896ebb395c58e5ad04eca2f0f11"
+    },
+    "001-155198.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-155198&filename=001-155198.docx&logEvent=False",
+      "sha256": "61a36e08e600edbcb477f85742cba9b3e64c87ff3d68c1af53060d9472121981"
+    },
+    "001-158945.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-158945&filename=001-158945.docx&logEvent=False",
+      "sha256": "a7926d91a1a102961dd01045d317a39aba347e2eedac27f9225bb6670e7af1c1"
+    },
+    "001-154007.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-154007&filename=001-154007.docx&logEvent=False",
+      "sha256": "714bf28300308a1ec10d454b2574c8479701ea36567102d6ddb9c5e408f5b97c"
+    },
+    "001-100903.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-100903&filename=001-100903.docx&logEvent=False",
+      "sha256": "72ab3a691d9bcace9909b8daf042587ef09af5b019fbb762c4476529c2059b02"
+    },
+    "001-163348.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-163348&filename=001-163348.docx&logEvent=False",
+      "sha256": "07a8855ab69cb32d302184172b9f96753ca3146abcafcd1e94d866fcc32dc4dc"
+    },
+    "001-104515.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-104515&filename=001-104515.docx&logEvent=False",
+      "sha256": "9ad226f809677cca5e2e8bbe1c3d218d701b6c8c7b3105611f2b63d78680be02"
+    },
+    "001-155352.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-155352&filename=001-155352.docx&logEvent=False",
+      "sha256": "a7eb9efe22cb0d9688e23e01a8acdf314d2f38e615c64b49a8abaeab5024566e"
+    },
+    "001-188267.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-188267&filename=001-188267.docx&logEvent=False",
+      "sha256": "e2dc307d8f764c37aa33215ec67454a04d32ef9b0d0dad22a1106fa45e796b51"
+    },
+    "001-187919.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-187919&filename=001-187919.docx&logEvent=False",
+      "sha256": "01aaeb6db865ba09b71be3ecebc1c4133647aeb3a2016b799d9b9f17741505f6"
+    },
+    "001-80484.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-80484&filename=001-80484.docx&logEvent=False",
+      "sha256": "64a736dac411dea15bb599b7a40e24453dee803341e11b40e1d293046b5c8878"
+    },
+    "001-98909.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-98909&filename=001-98909.docx&logEvent=False",
+      "sha256": "92cf005d1b3a15de747c66d3fd20e853fc5644b474036a6eacf34bf0c397c9f1"
+    },
+    "001-79570.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-79570&filename=001-79570.docx&logEvent=False",
+      "sha256": "90ba2b1400c71ef611920f71681c8da90781598efdfd43c0db91c4041d7b6d86"
+    },
+    "001-85019.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-85019&filename=001-85019.docx&logEvent=False",
+      "sha256": "b8a64e2d7d57846d2ef5c85af05da6661ad8297a545a737cec7bff13b2b05109"
+    },
+    "001-179568.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-179568&filename=001-179568.docx&logEvent=False",
+      "sha256": "f877759d2368cac4c32d02b43b9e66090772ed303ca8cd9f50c380743482de43"
+    },
+    "001-104804.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-104804&filename=001-104804.docx&logEvent=False",
+      "sha256": "a121930f11defc6e3d6759dd7e1de9e34aee77f4aa61c2836d273d83c9b30fe8"
+    },
+    "001-76169.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-76169&filename=001-76169.docx&logEvent=False",
+      "sha256": "7ba455a83f3715906b24d7f4080ceb51f214cda923a10152dc232ffe7b303d55"
+    },
+    "001-61931.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-61931&filename=001-61931.docx&logEvent=False",
+      "sha256": "46cff585119385d5dd3ab7c145e7e469a128f40a25431da746b857bacbc9a088"
+    },
+    "001-116123.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-116123&filename=001-116123.docx&logEvent=False",
+      "sha256": "ea6cfe94eb43a252f9fc764430ee135eae240f9de5ea3744c3eaeecc44808116"
+    },
+    "001-179570.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-179570&filename=001-179570.docx&logEvent=False",
+      "sha256": "710c87cc67695b8686fa06d1002e329804b1a8f18aaf5b07954637c6d9d6a486"
+    },
+    "001-165442.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-165442&filename=001-165442.docx&logEvent=False",
+      "sha256": "a043fd99e18290bdf989e952e3da90972b8adaf0ba594704b2a0681d36eb8512"
+    },
+    "001-91777.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-91777&filename=001-91777.docx&logEvent=False",
+      "sha256": "fd4bb6d9f671e69199ab76f264a7c937b97a3c9e2dbdb158630df48bf4f3d8f4"
+    },
+    "001-104956.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-104956&filename=001-104956.docx&logEvent=False",
+      "sha256": "94b6ff446a5d6a9ee7aadcc25a0dd228ec8f5fccda9712edb6ba79fac290bfb9"
+    },
+    "001-90933.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-90933&filename=001-90933.docx&logEvent=False",
+      "sha256": "9cdf08b3704d181fa68fcb1219c53acafa56b7e10785e40718bcc58bfdc140c1"
+    },
+    "001-90448.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-90448&filename=001-90448.docx&logEvent=False",
+      "sha256": "0c7b4087fa6181c03083eb4609bf177289c091c2940013b4e7e5a74734408b7b"
+    },
+    "001-103232.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-103232&filename=001-103232.docx&logEvent=False",
+      "sha256": "86e9e341e484e1b7faf559f03eeabdf563585f6bf0a8d79299ac5afa4ff0fab6"
+    },
+    "001-100686.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-100686&filename=001-100686.docx&logEvent=False",
+      "sha256": "c8bf0b9215818f97366f6fc91e3fc3b4c9393afefb4ecc8945f0adff43f41a3f"
+    },
+    "001-141434.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-141434&filename=001-141434.docx&logEvent=False",
+      "sha256": "db97fb6008ef86f54f6d7e75fd59ba1957d7b30f11d3ee2c1ddcb06bd805c17c"
+    },
+    "001-126347.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-126347&filename=001-126347.docx&logEvent=False",
+      "sha256": "540191e151db05dae15e35c47e8e65a6047a94ce8e4dd7dca8884c85f1d38656"
+    },
+    "001-79235.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-79235&filename=001-79235.docx&logEvent=False",
+      "sha256": "2a2506fa86d8ef4ad3ab1cb2af74f24b3c08266a701783335ef8d157edf3cc87"
+    },
+    "001-105336.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-105336&filename=001-105336.docx&logEvent=False",
+      "sha256": "a56473bd57118ebebdba7d51845da078954cce30ad71388aa354cfe118c94812"
+    },
+    "001-106272.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-106272&filename=001-106272.docx&logEvent=False",
+      "sha256": "e6ba3385f0bcda11e72edd883448f8af2d6fef1e6e294518198b2ecf0806b230"
+    },
+    "001-86189.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-86189&filename=001-86189.docx&logEvent=False",
+      "sha256": "cfbe0c84131d448dcd52fcbf202e13e95b0465ec065ff88a71555c8b2bcdc317"
+    },
+    "001-77659.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-77659&filename=001-77659.docx&logEvent=False",
+      "sha256": "c98311421c1cb1205d6771555eb8b9770bcc3b5552179cf01f2c95e25243ab1f"
+    },
+    "001-94630.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-94630&filename=001-94630.docx&logEvent=False",
+      "sha256": "b54f2ee83dfb6635f27cefe38fa53511938627f3b381f7ca6b8453987be818e6"
+    },
+    "001-59626.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-59626&filename=001-59626.docx&logEvent=False",
+      "sha256": "37d27290daa9c9ea21c1bba6d329e8fff615424ee3a27d9bcee2a42698323d4b"
+    },
+    "001-187604.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-187604&filename=001-187604.docx&logEvent=False",
+      "sha256": "53bb32f7c82c9ad202c3e5eebda23a720aaad9b3608e47cb5e224e6b75149607"
+    },
+    "001-176970.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-176970&filename=001-176970.docx&logEvent=False",
+      "sha256": "cb0f04076696bbd8b7943fa935c3bb6c64d6ce4b3dded636f05ad0301dea36c7"
+    },
+    "001-76467.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-76467&filename=001-76467.docx&logEvent=False",
+      "sha256": "7837ea5709cd719f6111b730068217f91d10508cc054c713f5b64b405a190709"
+    },
+    "001-87448.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-87448&filename=001-87448.docx&logEvent=False",
+      "sha256": "00e8674be908e1897ed4a9af8faba759f10bb4130a3d7551b1bed0c5cad92210"
+    },
+    "001-148267.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-148267&filename=001-148267.docx&logEvent=False",
+      "sha256": "c99bced7032f6a9f116a70ff12eac07e28eaa72f26d6bd06651db0047e2fdd79"
+    },
+    "001-158946.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-158946&filename=001-158946.docx&logEvent=False",
+      "sha256": "c83104634e794a6b632e00e3f61d766dd9b111d0444ce3736a2c09e5792a87b4"
+    },
+    "001-177938.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-177938&filename=001-177938.docx&logEvent=False",
+      "sha256": "d8b74163cb5b1137a11df0aced1581fbbc37bdc0fa1ba1da554bb534feef4c82"
+    },
+    "001-115213.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-115213&filename=001-115213.docx&logEvent=False",
+      "sha256": "6791ed69ffee008d3f72eba1e69564b6d483d80a30b08aa4e62ba7f94180843b"
+    },
+    "001-69529.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-69529&filename=001-69529.docx&logEvent=False",
+      "sha256": "32bd1d600a04b457a2d03a723ba66f8cc97109acdddab385c28a9e835c55e54e"
+    },
+    "001-97621.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-97621&filename=001-97621.docx&logEvent=False",
+      "sha256": "186bfc42b4d0fe2ee736c7dcd8598cdd3558c97860b2c2967cea4fdc5a3cdd3d"
+    },
+    "001-184670.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-184670&filename=001-184670.docx&logEvent=False",
+      "sha256": "6b47995463192a24835a93b9ccf7312f8c484a4cb43c2cc56be010916063f32c"
+    },
+    "001-108532.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-108532&filename=001-108532.docx&logEvent=False",
+      "sha256": "6cab0b358545c3cbd2b4e511605abea11f377c3ebb96f2722d4051916a92045c"
+    },
+    "001-81996.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-81996&filename=001-81996.docx&logEvent=False",
+      "sha256": "ca6f9f4199133f8ccc041d2942ebe6aee45e83afd1b2d7d5fca416b7d20f612a"
+    },
+    "001-59885.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-59885&filename=001-59885.docx&logEvent=False",
+      "sha256": "b24c015cfb5f69c48f4b481d5a67376b4003cfba7986598ae42994275636cfbc"
+    },
+    "001-103426.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-103426&filename=001-103426.docx&logEvent=False",
+      "sha256": "f18a2d394a30d9927974b7cbda2cbb7ad2da57c6e934d761bbcba3ef2e329732"
+    },
+    "001-68178.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-68178&filename=001-68178.docx&logEvent=False",
+      "sha256": "ad9e620686e7ee63debffe5c0f612da2f0b7d60d1deec4e5ae7a4dd413eafc49"
+    },
+    "001-145228.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-145228&filename=001-145228.docx&logEvent=False",
+      "sha256": "4ba001dd95c8dfa92f1db8c84a07725d511f7f83aad206fd34dff6207d0165af"
+    },
+    "001-159566.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-159566&filename=001-159566.docx&logEvent=False",
+      "sha256": "408c74148288cd1a2757e051a03d14ababfb24cd63d1acabae06b2634dd28e51"
+    },
+    "001-165952.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-165952&filename=001-165952.docx&logEvent=False",
+      "sha256": "a4e9995bc56121bedae3ab8957493b5a94286cc7e013f51cc72e92b376a4f3db"
+    },
+    "001-61701.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-61701&filename=001-61701.docx&logEvent=False",
+      "sha256": "5c3d908f654124c0d6dd021903364129fabe3cb84ccaca47c6ff2fbe81b3a901"
+    },
+    "001-183118.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-183118&filename=001-183118.docx&logEvent=False",
+      "sha256": "65efb6d1c6f1ce721fe4e7f363ccbef28dddfb698f5b20efc14eda26b83aff80"
+    },
+    "001-184475.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-184475&filename=001-184475.docx&logEvent=False",
+      "sha256": "ed889f01cfa6aa80190db297d0abd1a0c051475b6fc8123b23544f779e10909e"
+    },
+    "001-182243.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-182243&filename=001-182243.docx&logEvent=False",
+      "sha256": "a9520770c32d47df9855347481c43109c18b1b82110b311b5b29ba97f49140cd"
+    },
+    "001-175646.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-175646&filename=001-175646.docx&logEvent=False",
+      "sha256": "ddb76709336858e382a0992ca75a3d120c22b6a836361beaf4935bcfee8baa76"
+    },
+    "001-102302.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-102302&filename=001-102302.docx&logEvent=False",
+      "sha256": "0229840877de8aad2041cf9f1833c3bbcf954eaef4b7e843feb3e959395e2376"
+    },
+    "001-177226.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-177226&filename=001-177226.docx&logEvent=False",
+      "sha256": "bf985de1cc82cc13c364f649cadb707b16065e2236b0ad866f7160002d1c45ba"
+    },
+    "001-60597.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-60597&filename=001-60597.docx&logEvent=False",
+      "sha256": "a37ef1a5117cfde02cc05a697048f849e8366747f6e90ede22e7e9e28cbbe999"
+    },
+    "001-69239.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-69239&filename=001-69239.docx&logEvent=False",
+      "sha256": "63245c6c04ea3cfc5f855d4551de129620b5d4d9f8fe15e772ba11d730e0fecc"
+    },
+    "001-162864.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-162864&filename=001-162864.docx&logEvent=False",
+      "sha256": "582000b10ab0ab26de5dd3861d8096524193abc45b0eeed4d67839ce8940efac"
+    },
+    "001-61334.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-61334&filename=001-61334.docx&logEvent=False",
+      "sha256": "6adefc42f7442bc02616d615a4653b116c04fa08131a85e111812487c293f31e"
+    },
+    "001-177082.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-177082&filename=001-177082.docx&logEvent=False",
+      "sha256": "5ccda9c1080d6aebdd1d19aa09018a6d3f4f72024e71fa7c9a5a0e177d9b5176"
+    },
+    "001-107203.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-107203&filename=001-107203.docx&logEvent=False",
+      "sha256": "1c8d607bf554cad80c49b8a0f5f3f6bdcd0b57680ddb88db274d2742e19ab8be"
+    },
+    "001-122978.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-122978&filename=001-122978.docx&logEvent=False",
+      "sha256": "c5c9e8ea134791b9ab67feacde382061da2358c7c471620af946d8c56c0425b0"
+    },
+    "001-72033.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-72033&filename=001-72033.docx&logEvent=False",
+      "sha256": "145fa4c3b9324184df1e8a54a379a4dadf220c95eded3a3896e13c3b3ac01369"
+    },
+    "001-60917.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-60917&filename=001-60917.docx&logEvent=False",
+      "sha256": "ebc1e2882091e4a2bce87f92ab6b4508a9a60a59ee4a36f9b6aff3979783f6ed"
+    },
+    "001-68920.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-68920&filename=001-68920.docx&logEvent=False",
+      "sha256": "20e137f4c6efd915f16d932ac3108df8d086f4c0c42ba79a9b87f4c4b991f757"
+    },
+    "001-110188.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-110188&filename=001-110188.docx&logEvent=False",
+      "sha256": "d529920ae6837b761cd3d37b1f768312cb2919c5f3e72d66b2c7ad41f10ab812"
+    },
+    "001-170359.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-170359&filename=001-170359.docx&logEvent=False",
+      "sha256": "0d0504b6903be2415d2499258bdc6ea4d66d75b02f173f7191d91c8063df65c2"
+    },
+    "001-178877.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-178877&filename=001-178877.docx&logEvent=False",
+      "sha256": "76d0d81f9f9cc23c5011bde1295dea5c2c993e29b46f464f9d8e5ca554e16ff0"
+    },
+    "001-95896.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-95896&filename=001-95896.docx&logEvent=False",
+      "sha256": "73d82356230c9e5424551fe2c5aeaf376a4cb8de8cb53ee06e0a79491f146871"
+    },
+    "001-180486.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-180486&filename=001-180486.docx&logEvent=False",
+      "sha256": "f4ab5076bff3c27249ed61cc16ce15febf95709ae6995b45203124897e0a61b6"
+    },
+    "001-172077.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-172077&filename=001-172077.docx&logEvent=False",
+      "sha256": "c14b0a4a15f0ae68fb0fcbdfb3871d6fb22e0da6bd2e1bece0729ee075555ec1"
+    },
+    "001-145068.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-145068&filename=001-145068.docx&logEvent=False",
+      "sha256": "de20d5ff7b45d8caa5713e05472400c11ebb359dcc9ea7604d6ca04ae777eb18"
+    },
+    "001-170344.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-170344&filename=001-170344.docx&logEvent=False",
+      "sha256": "42ad2117bc22f80793467517a5109cd381f5dfd722f9e38c84372eb0208c2c00"
+    },
+    "001-118936.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-118936&filename=001-118936.docx&logEvent=False",
+      "sha256": "1377bc4693d9fda96c05d1e20414033daf2368462e5f9956f7d6da1a19283723"
+    },
+    "001-168066.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-168066&filename=001-168066.docx&logEvent=False",
+      "sha256": "12f7334456ef1d8d9aca1e28e1fbea818f262667c8d2e2e71dee0394a6948fcc"
+    },
+    "001-111890.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-111890&filename=001-111890.docx&logEvent=False",
+      "sha256": "807670f8d6f5e57e36ab6b423a9dfb548bb50fb3f5771657cbfad4a07fff2962"
+    },
+    "001-82711.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-82711&filename=001-82711.docx&logEvent=False",
+      "sha256": "03c0524e830d0ffd73b7ca23da6f254b900589690f4984aac2e2be0a2a20190e"
+    },
+    "001-99026.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-99026&filename=001-99026.docx&logEvent=False",
+      "sha256": "7504e8cd29a4a632b962de2bd2f7f462df1cfc12947dbd6178e311aee4d654f1"
+    },
+    "001-61142.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-61142&filename=001-61142.docx&logEvent=False",
+      "sha256": "49b64c97912d090b09a9fceb246be34d58200921d39e579ba9550f6c14b68bd6"
+    },
+    "001-156261.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-156261&filename=001-156261.docx&logEvent=False",
+      "sha256": "191904f7656379631d470c4e66ff6c7b72fc35d7d4d54dca2ad6dd229c61a99b"
+    },
+    "001-178904.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-178904&filename=001-178904.docx&logEvent=False",
+      "sha256": "bf0cd1de8882c68a5ceba0438bf790ceed9aff787c2d34aba9ccbb8a00ea2f24"
+    },
+    "001-138992.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-138992&filename=001-138992.docx&logEvent=False",
+      "sha256": "f525e005e6f9319d240208549dd085c8afe8c597d1e4a5bcef864d06bd52ec68"
+    },
+    "001-156518.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-156518&filename=001-156518.docx&logEvent=False",
+      "sha256": "6778f8a63e3f10550aa08681f9382d00bcae34360c75102111e1588fc7becafc"
+    },
+    "001-60522.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-60522&filename=001-60522.docx&logEvent=False",
+      "sha256": "73f682e30a31b9ab785880ff303f0c5dc39628040f45abe1c44a9464b40011cb"
+    },
+    "001-61188.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-61188&filename=001-61188.docx&logEvent=False",
+      "sha256": "29f11c20574bf89dc719660a55da32eafac405424ce60009ff748d452225fad1"
+    },
+    "001-114492.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-114492&filename=001-114492.docx&logEvent=False",
+      "sha256": "e19587d7817af8f13af9cfa30f8521819f8fbb6718a377d84ecfc95ff8212e55"
+    },
+    "001-110174.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-110174&filename=001-110174.docx&logEvent=False",
+      "sha256": "f072efe8c3b1906725a0ed2d7d8274604f134493afd0367c5b1406ab4fa69616"
+    },
+    "001-89420.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-89420&filename=001-89420.docx&logEvent=False",
+      "sha256": "c9b7fc4c858e1a39ce78567ec555cc199f75a38629f994696c8eb68f598ecca6"
+    },
+    "001-181202.docx": {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/?library=ECHR&id=001-181202&filename=001-181202.docx&logEvent=False",
+      "sha256": "07ac9ff28f0410b5524c11de77976937b21abbd297d3d3ea16e58d3d99f01e33"
+    }
+  },
+  "release_files": {
+    "data/datasets/sv_echr.jsonl": {
+      "format": "jsonl",
+      "original_sha256": "c94586e5427fc8902ec0a7c2ccae1a00e4406304b4d80e9f8cf697a4739b0f2d",
+      "released_sha256": "88e91ab4c6d47ccc6d7365761a6bd7ca6857ccc94745b0cf181099282ac4bd2f",
+      "bom": false,
+      "newline": "\n",
+      "original_records_sha256": "ed4b3c6623dea58846b152185054c672779b6502922c5858ff09ef05a9a2c3b1"
+    },
+    "data/sources/sv_echr_150.jsonl": {
+      "format": "jsonl",
+      "original_sha256": "1d9ca73c002462e863161099faed39fe7d33c315e60694be52f242d933741dc4",
+      "released_sha256": "88e91ab4c6d47ccc6d7365761a6bd7ca6857ccc94745b0cf181099282ac4bd2f",
+      "bom": false,
+      "newline": "\r\n",
+      "original_records_sha256": "ed4b3c6623dea58846b152185054c672779b6502922c5858ff09ef05a9a2c3b1"
+    },
+    "data/rationale/selected_cases.jsonl": {
+      "format": "jsonl",
+      "original_sha256": "b0634d17f024e0001961c616a39bc9a6699546b0207de9db4aaf95d0a1dc06b4",
+      "released_sha256": "5d2ad8755ae3ef4f4a638becbe30563e7f54eaf18f768a4e4fadc06c28fe26d8",
+      "bom": false,
+      "newline": "\r\n",
+      "original_records_sha256": "7237c0f1f49fcd5f36ededcc32f66c1117ebdda88d240a1e9d7ed1d96090d8dc"
+    },
+    "data/metadata/dataset_examples.csv": {
+      "format": "csv",
+      "original_sha256": "3f8198d6ff2d000ff85e3142131611110b676583b6943c84b29bcbe08df77d34",
+      "released_sha256": "3064d608d28b2bfb13de29882f50fbd613479d5f1053d9d8eec6f4876b1ff28b",
+      "bom": false,
+      "newline": "\r\n"
+    }
+  },
+  "embedded_quotes": {
+    "[SV-ECHR source quotation 902a33ae64cebc2d81d4655a37e57593243b006e630af8d1aa8ee875e8718063]": {
+      "file": "001-61931.docx",
+      "document_index": 236,
+      "mode": "raw",
+      "start": 244,
+      "length": 66,
+      "sha256": "902a33ae64cebc2d81d4655a37e57593243b006e630af8d1aa8ee875e8718063"
+    },
+    "[SV-ECHR source quotation 42a99908ea2e8293bd5761ef85a1220943273e0e009d8cd851e0f9a7184ef05b]": {
+      "file": "001-61931.docx",
+      "document_index": 236,
+      "mode": "raw",
+      "start": 171,
+      "length": 73,
+      "sha256": "42a99908ea2e8293bd5761ef85a1220943273e0e009d8cd851e0f9a7184ef05b"
+    },
+    "[SV-ECHR source quotation 3a19c691f0fd4531c9ecb639278a879e3d1a3f90b513ee2b612c0d98589cbd1f]": {
+      "file": "001-61931.docx",
+      "document_index": 236,
+      "mode": "raw",
+      "start": 136,
+      "length": 207,
+      "sha256": "3a19c691f0fd4531c9ecb639278a879e3d1a3f90b513ee2b612c0d98589cbd1f"
+    },
+    "[SV-ECHR source quotation 35437e44789ae44c68d09df8003089f9a26e791d41846213c35879453c0032b9]": {
+      "file": "train_text.jsonl",
+      "case_id": "001-90933",
+      "field": "facts",
+      "index": 0,
+      "mode": "raw",
+      "start": 4,
+      "length": 111,
+      "sha256": "35437e44789ae44c68d09df8003089f9a26e791d41846213c35879453c0032b9"
+    },
+    "[SV-ECHR source quotation bf87319c5d8b0aa92911a6ce4faa51f0509c5fba656c35d4f0a93473a5f896d5]": {
+      "file": "train_text.jsonl",
+      "case_id": "001-90933",
+      "field": "facts",
+      "index": 4,
+      "mode": "raw",
+      "start": 138,
+      "length": 78,
+      "sha256": "bf87319c5d8b0aa92911a6ce4faa51f0509c5fba656c35d4f0a93473a5f896d5"
+    },
+    "[SV-ECHR source quotation 316417699234d6557f3fcda1379b33f9be0937082b5658d57ecd16e832bb7085]": {
+      "file": "train_text.jsonl",
+      "case_id": "001-76467",
+      "field": "facts",
+      "index": 4,
+      "mode": "raw",
+      "start": 324,
+      "length": 68,
+      "sha256": "316417699234d6557f3fcda1379b33f9be0937082b5658d57ecd16e832bb7085"
+    },
+    "[SV-ECHR source quotation 9d778eb60869ca290209daf568e4ddce73b8bcc078403540ea2c573d6122030d]": {
+      "file": "train_text.jsonl",
+      "case_id": "001-76467",
+      "field": "facts",
+      "index": 4,
+      "mode": "raw",
+      "start": 0,
+      "length": 147,
+      "sha256": "9d778eb60869ca290209daf568e4ddce73b8bcc078403540ea2c573d6122030d"
+    }
+  }
+}

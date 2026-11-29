@@ -1,0 +1,6 @@
+model,comparable_datasets,turn_1_higher,equal,later_higher
+GPT-5.6 Sol,7,7,0,0
+Claude Opus 5,7,6,0,1
+Gemini 3.7 Flash,5,3,1,1
+Qwen 3.7 Flash,6,6,0,0
+DeepSeek V4 Flash 0731,7,6,0,1

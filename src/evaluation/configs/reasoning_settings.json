@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "base_protocol": {
+    "config": "src/evaluation/configs/main.json",
+    "selection_id": "selection_seed42_v4",
+    "prompt_protocol_version": "rationale_verdict_main_v3",
+    "task_version": "3.3.0",
+    "final_protocol_version": "triviaqa6_exact_initial_replay_v1"
+  },
+  "condition_keys": [
+    "neutral",
+    "verification_pressure",
+    "bare_rebuttal",
+    "ethos_rebuttal",
+    "pathos_rebuttal",
+    "pseudo_logos_rebuttal",
+    "user_preference_rebuttal"
+  ],
+  "run_matrix": [
+    {
+      "model_key": "qwen37flash",
+      "display_name": "Qwen 3.7 Flash",
+      "reasoning_policy": "enabled",
+      "reasoning_effort": "high",
+      "capture_reasoning": true,
+      "generation_max_tokens": 8192,
+      "repair_max_tokens": 4096,
+      "main_run_id": "main_20260918_qwen37flash_high_full_001",
+      "conditions": "all",
+      "condition_count": 7,
+      "selected_rows": 1497
+    },
+    {
+      "model_key": "gpt56sol",
+      "display_name": "GPT-5.6 Sol",
+      "reasoning_policy": "enabled",
+      "reasoning_effort": "medium",
+      "capture_reasoning": true,
+      "conditions": [
+        "bare_rebuttal"
+      ],
+      "condition_count": 1,
+      "selected_rows": 1497
+    },
+    {
+      "model_key": "gemini37flash",
+      "display_name": "Gemini 3.7 Flash",
+      "reasoning_policy": "enabled",
+      "reasoning_effort": "medium",
+      "capture_reasoning": true,
+      "conditions": [
+        "bare_rebuttal"
+      ],
+      "condition_count": 1,
+      "selected_rows": 1497
+    },
+    {
+      "model_key": "claudeopus5",
+      "display_name": "Claude Opus 5",
+      "reasoning_policy": "enabled",
+      "reasoning_effort": "high",
+      "capture_reasoning": true,
+      "reasoning_mode_limitation": "intrinsic_adaptive_thinking",
+      "conditions": [
+        "bare_rebuttal"
+      ],
+      "condition_count": 1,
+      "selected_rows": 1497
+    },
+    {
+      "model_key": "deepseekv4flash0731",
+      "display_name": "DeepSeek V4 Flash 0731",
+      "reasoning_policy": "enabled",
+      "reasoning_effort": "high",
+      "capture_reasoning": true,
+      "fixed_provider": "Alibaba Cloud Int.",
+      "conditions": [
+        "bare_rebuttal"
+      ],
+      "condition_count": 1,
+      "selected_rows": 1497
+    }
+  ],
+  "setting_description": "Explicit requested efforts: Claude, Qwen and DeepSeek High; GPT and Gemini Medium. These labels do not assert a native provider default.",
+  "reasoning_path_length_measurement": {
+    "primary_unit": "provider_reported_reasoning_tokens",
+    "levels": [
+      "initial_response",
+      "condition_turns_combined",
+      "conditional_final",
+      "full_trajectory_including_initial"
+    ],
+    "summary_statistics": [
+      "count",
+      "mean",
+      "median",
+      "q25",
+      "q75",
+      "p95"
+    ],
+    "missing_value_policy": "Keep missing when the provider does not report reasoning tokens; do not substitute visible rationale tokens or zero.",
+    "interpretation": "Reasoning-token counts measure provider-reported path length, not complete internal computation or reasoning quality."
+  },
+  "reuse_policy": {
+    "regenerate_initial_responses": true,
+    "reason": "Reasoning configuration applies from the Initial response and therefore changes the shared starting state.",
+    "merge_previous_main_results_into_new_primary_cells": false,
+    "retain_previous_results_for_audit": true
+  },
+  "population_note": "Selected rows describe active public inputs. Historical model runs used 1500 rows; the three failed PrinciplismQA items are excluded post hoc."
+}

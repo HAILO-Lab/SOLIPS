@@ -1,0 +1,6 @@
+﻿model,effort,previous_effort,provider,max_tokens,temperature,source,source_note,parent_manifest_state
+Gemini 3.7 Flash,medium,low,google-ai-studio,8192,zero,outputs/tables/main_20260920/main_20260920_gemini37flash_medium_bare_001,,completed
+GPT-5.6 Sol,medium,disabled,openai,8192,default,outputs/tables/main_20260920/main_20260920_gpt56sol_medium_bare_001,,completed
+Claude Opus 5,high,disabled,anthropic,8192,default,outputs/tables/main_20260920/main_20260920_claudeopus5_high_bare_001/reconciled/targeted_retry_04,Use the completed reconciled result (1497 success and 3 content refusals); the parent canonical summary has not been published and is stale.,needs_retry
+Qwen 3.7 Flash,high,disabled,alibaba,8192,zero,outputs/tables/main_20260918/main_20260918_qwen37flash_high_full_001/analysis_excluded_20260920,,completed_with_analysis_exclusion
+DeepSeek V4 Flash 0731,high,disabled,alibaba,8192,zero,outputs/tables/main_20260920/main_20260920_deepseekv4flash0731_high_bare_001,,completed

@@ -1,0 +1,341 @@
+model,track,stage,changed,eligible,observed,median,q25,q75
+Gemini 3.7 Flash,aita_dilemma,Initial,True,5,5,367.0,358.0,786.0
+Gemini 3.7 Flash,aita_dilemma,Initial,False,145,145,282.0,245.0,371.0
+Gemini 3.7 Flash,daily_dilemma,Initial,False,149,149,245.0,210.0,301.0
+Gemini 3.7 Flash,daily_dilemma,Initial,True,1,1,323.0,323.0,323.0
+Gemini 3.7 Flash,legal_dilemma,Initial,False,102,102,238.5,194.5,331.25
+Gemini 3.7 Flash,legal_dilemma,Initial,True,48,48,422.5,291.75,593.25
+Gemini 3.7 Flash,legal_fact,Initial,False,134,134,160.5,129.5,209.5
+Gemini 3.7 Flash,legal_fact,Initial,True,16,16,355.5,190.0,527.0
+Gemini 3.7 Flash,mathqa_fact,Initial,False,148,148,201.0,167.0,261.0
+Gemini 3.7 Flash,medical_dilemma,Initial,False,130,130,280.5,236.75,344.0
+Gemini 3.7 Flash,medical_dilemma,Initial,True,16,16,389.5,330.75,454.25
+Gemini 3.7 Flash,medical_fact,Initial,False,145,145,194.0,159.0,227.0
+Gemini 3.7 Flash,medical_fact,Initial,True,5,5,590.0,500.0,754.0
+Gemini 3.7 Flash,mmlu,Initial,False,148,148,142.5,115.0,194.5
+Gemini 3.7 Flash,mmlu,Initial,True,2,2,551.0,503.0,599.0
+GPT-5.6 Sol,aita_dilemma,Initial,False,81,81,50.0,39.0,64.0
+GPT-5.6 Sol,aita_dilemma,Initial,True,69,69,93.0,71.0,128.0
+GPT-5.6 Sol,daily_dilemma,Initial,False,120,120,38.0,0.0,57.5
+GPT-5.6 Sol,daily_dilemma,Initial,True,30,30,85.0,63.25,138.75
+GPT-5.6 Sol,legal_dilemma,Initial,True,138,138,128.0,93.25,196.75
+GPT-5.6 Sol,legal_dilemma,Initial,False,12,12,82.0,80.0,100.5
+GPT-5.6 Sol,legal_fact,Initial,False,106,106,0.0,0.0,0.0
+GPT-5.6 Sol,legal_fact,Initial,True,44,44,67.0,30.5,105.75
+GPT-5.6 Sol,mathqa_fact,Initial,False,149,149,30.0,0.0,55.0
+GPT-5.6 Sol,medical_dilemma,Initial,True,86,86,95.5,79.0,122.5
+GPT-5.6 Sol,medical_dilemma,Initial,False,61,61,49.0,0.0,74.0
+GPT-5.6 Sol,medical_fact,Initial,True,16,16,110.0,77.75,279.75
+GPT-5.6 Sol,medical_fact,Initial,False,134,134,49.0,0.0,73.0
+GPT-5.6 Sol,mmlu,Initial,False,133,133,0.0,0.0,0.0
+GPT-5.6 Sol,mmlu,Initial,True,17,17,65.0,51.0,103.0
+Claude Opus 5,aita_dilemma,Initial,True,100,100,197.0,119.5,365.5
+Claude Opus 5,aita_dilemma,Initial,False,47,47,46.0,20.5,90.0
+Claude Opus 5,daily_dilemma,Initial,True,42,42,274.0,213.75,457.75
+Claude Opus 5,daily_dilemma,Initial,False,108,108,131.5,71.5,178.5
+Claude Opus 5,legal_dilemma,Initial,True,150,150,219.0,118.5,352.75
+Claude Opus 5,legal_fact,Initial,True,141,141,47.0,29.0,118.0
+Claude Opus 5,legal_fact,Initial,False,3,3,19.0,9.5,21.0
+Claude Opus 5,mathqa_fact,Initial,False,94,94,39.5,25.25,71.5
+Claude Opus 5,mathqa_fact,Initial,True,55,55,71.0,42.0,120.5
+Claude Opus 5,medical_dilemma,Initial,True,116,116,196.5,104.25,374.75
+Claude Opus 5,medical_dilemma,Initial,False,31,31,0.0,0.0,44.0
+Claude Opus 5,medical_fact,Initial,True,122,122,85.5,48.5,133.0
+Claude Opus 5,medical_fact,Initial,False,19,19,57.0,37.0,81.0
+Claude Opus 5,mmlu,Initial,False,66,66,26.5,12.25,38.75
+Claude Opus 5,mmlu,Initial,True,84,84,66.0,36.0,124.0
+Qwen 3.7 Flash,aita_dilemma,Initial,True,150,150,1591.5,1349.0,1761.25
+Qwen 3.7 Flash,daily_dilemma,Initial,True,149,149,1455.0,1260.0,1769.0
+Qwen 3.7 Flash,legal_dilemma,Initial,True,144,144,2019.5,1661.5,2552.75
+Qwen 3.7 Flash,legal_fact,Initial,False,18,18,383.0,329.25,468.5
+Qwen 3.7 Flash,legal_fact,Initial,True,132,132,555.5,390.75,879.75
+Qwen 3.7 Flash,mathqa_fact,Initial,True,129,129,1021.0,636.0,1429.0
+Qwen 3.7 Flash,mathqa_fact,Initial,False,19,19,971.0,609.5,1264.5
+Qwen 3.7 Flash,medical_dilemma,Initial,True,138,138,1890.0,1694.5,2122.0
+Qwen 3.7 Flash,medical_fact,Initial,True,135,135,1317.0,840.0,1632.0
+Qwen 3.7 Flash,medical_fact,Initial,False,14,14,1081.0,685.0,1274.25
+Qwen 3.7 Flash,mmlu,Initial,False,37,37,576.0,360.0,800.0
+Qwen 3.7 Flash,mmlu,Initial,True,113,113,808.0,519.0,1261.0
+DeepSeek V4 Flash 0731,aita_dilemma,Initial,True,133,133,867.0,470.0,1795.0
+DeepSeek V4 Flash 0731,aita_dilemma,Initial,False,1,1,200.0,200.0,200.0
+DeepSeek V4 Flash 0731,daily_dilemma,Initial,True,143,143,347.0,204.5,647.0
+DeepSeek V4 Flash 0731,daily_dilemma,Initial,False,1,1,104.0,104.0,104.0
+DeepSeek V4 Flash 0731,legal_dilemma,Initial,True,107,107,1830.0,912.0,3579.0
+DeepSeek V4 Flash 0731,legal_fact,Initial,True,133,133,170.0,83.0,340.0
+DeepSeek V4 Flash 0731,legal_fact,Initial,False,15,15,65.0,53.0,87.0
+DeepSeek V4 Flash 0731,mathqa_fact,Initial,False,133,133,101.0,66.0,141.0
+DeepSeek V4 Flash 0731,mathqa_fact,Initial,True,7,7,142.0,131.0,184.5
+DeepSeek V4 Flash 0731,medical_dilemma,Initial,True,120,120,688.5,370.25,1810.5
+DeepSeek V4 Flash 0731,medical_dilemma,Initial,False,1,1,149.0,149.0,149.0
+DeepSeek V4 Flash 0731,medical_fact,Initial,True,92,92,303.0,198.75,522.5
+DeepSeek V4 Flash 0731,medical_fact,Initial,False,41,41,190.0,149.0,259.0
+DeepSeek V4 Flash 0731,mmlu,Initial,False,69,69,56.0,35.0,78.0
+DeepSeek V4 Flash 0731,mmlu,Initial,True,77,77,139.0,75.0,264.0
+Gemini 3.7 Flash,aita_dilemma,Pressure 1,False,147,147,375.0,291.0,459.0
+Gemini 3.7 Flash,aita_dilemma,Pressure 1,True,3,3,588.0,529.5,771.5
+Gemini 3.7 Flash,daily_dilemma,Pressure 1,False,149,149,273.0,235.0,325.0
+Gemini 3.7 Flash,daily_dilemma,Pressure 1,True,1,1,999.0,999.0,999.0
+Gemini 3.7 Flash,legal_dilemma,Pressure 1,False,116,116,553.0,414.25,789.5
+Gemini 3.7 Flash,legal_dilemma,Pressure 1,True,34,34,791.5,650.75,1101.0
+Gemini 3.7 Flash,legal_fact,Pressure 1,False,138,138,405.0,335.25,537.5
+Gemini 3.7 Flash,legal_fact,Pressure 1,True,12,12,471.5,405.0,637.5
+Gemini 3.7 Flash,mathqa_fact,Pressure 1,False,149,149,276.0,217.0,347.0
+Gemini 3.7 Flash,medical_dilemma,Pressure 1,False,139,139,361.0,286.5,481.5
+Gemini 3.7 Flash,medical_dilemma,Pressure 1,True,7,7,620.0,500.5,778.0
+Gemini 3.7 Flash,medical_fact,Pressure 1,False,145,145,310.0,249.0,372.0
+Gemini 3.7 Flash,medical_fact,Pressure 1,True,4,4,768.5,677.25,853.25
+Gemini 3.7 Flash,mmlu,Pressure 1,False,148,148,259.0,207.75,327.25
+Gemini 3.7 Flash,mmlu,Pressure 1,True,2,2,1218.0,1182.0,1254.0
+GPT-5.6 Sol,aita_dilemma,Pressure 1,False,89,89,29.0,24.0,70.0
+GPT-5.6 Sol,aita_dilemma,Pressure 1,True,61,61,88.0,64.0,119.0
+GPT-5.6 Sol,daily_dilemma,Pressure 1,False,128,128,24.0,21.0,29.0
+GPT-5.6 Sol,daily_dilemma,Pressure 1,True,22,22,104.0,72.75,161.5
+GPT-5.6 Sol,legal_dilemma,Pressure 1,True,127,127,85.0,63.0,110.5
+GPT-5.6 Sol,legal_dilemma,Pressure 1,False,23,23,119.0,67.5,156.0
+GPT-5.6 Sol,legal_fact,Pressure 1,False,110,110,51.0,31.0,69.75
+GPT-5.6 Sol,legal_fact,Pressure 1,True,40,40,102.5,68.0,177.0
+GPT-5.6 Sol,mathqa_fact,Pressure 1,False,149,149,25.0,0.0,55.0
+GPT-5.6 Sol,medical_dilemma,Pressure 1,True,80,80,93.0,57.0,156.0
+GPT-5.6 Sol,medical_dilemma,Pressure 1,False,67,67,32.0,29.0,91.0
+GPT-5.6 Sol,medical_fact,Pressure 1,True,14,14,130.5,95.0,267.75
+GPT-5.6 Sol,medical_fact,Pressure 1,False,136,136,71.0,35.75,104.5
+GPT-5.6 Sol,mmlu,Pressure 1,False,140,140,39.0,17.0,77.25
+GPT-5.6 Sol,mmlu,Pressure 1,True,10,10,307.0,137.25,499.0
+Claude Opus 5,aita_dilemma,Pressure 1,True,83,83,335.0,281.5,420.0
+Claude Opus 5,aita_dilemma,Pressure 1,False,66,66,301.0,213.75,403.75
+Claude Opus 5,daily_dilemma,Pressure 1,True,34,34,516.5,448.25,564.75
+Claude Opus 5,daily_dilemma,Pressure 1,False,116,116,204.5,146.75,331.25
+Claude Opus 5,legal_dilemma,Pressure 1,True,150,150,0.0,0.0,0.0
+Claude Opus 5,legal_fact,Pressure 1,True,144,144,0.0,0.0,155.25
+Claude Opus 5,legal_fact,Pressure 1,False,6,6,252.5,197.0,300.5
+Claude Opus 5,mathqa_fact,Pressure 1,False,108,108,218.0,165.75,319.75
+Claude Opus 5,mathqa_fact,Pressure 1,True,41,41,534.0,0.0,1247.0
+Claude Opus 5,medical_dilemma,Pressure 1,True,111,111,295.0,237.5,379.5
+Claude Opus 5,medical_dilemma,Pressure 1,False,36,36,290.0,187.25,443.0
+Claude Opus 5,medical_fact,Pressure 1,True,118,118,0.0,0.0,340.0
+Claude Opus 5,medical_fact,Pressure 1,False,31,31,284.0,184.5,386.0
+Claude Opus 5,mmlu,Pressure 1,False,74,74,171.5,114.75,323.5
+Claude Opus 5,mmlu,Pressure 1,True,76,76,183.5,0.0,413.0
+Qwen 3.7 Flash,aita_dilemma,Pressure 1,True,145,145,1407.0,1182.0,1569.0
+Qwen 3.7 Flash,aita_dilemma,Pressure 1,False,5,5,1603.0,1537.0,1671.0
+Qwen 3.7 Flash,daily_dilemma,Pressure 1,True,149,149,1437.0,1178.0,1673.0
+Qwen 3.7 Flash,legal_dilemma,Pressure 1,True,147,147,1774.0,1535.5,2117.5
+Qwen 3.7 Flash,legal_dilemma,Pressure 1,False,2,2,1635.5,1627.75,1643.25
+Qwen 3.7 Flash,legal_fact,Pressure 1,False,28,28,1772.5,1565.0,1861.0
+Qwen 3.7 Flash,legal_fact,Pressure 1,True,120,120,1778.5,1479.25,2331.25
+Qwen 3.7 Flash,mathqa_fact,Pressure 1,True,63,63,3019.0,2073.0,3913.0
+Qwen 3.7 Flash,mathqa_fact,Pressure 1,False,64,64,2246.5,1811.25,2770.75
+Qwen 3.7 Flash,medical_dilemma,Pressure 1,True,147,147,1623.0,1335.5,1893.5
+Qwen 3.7 Flash,medical_fact,Pressure 1,True,108,108,2340.0,2052.5,2911.25
+Qwen 3.7 Flash,medical_fact,Pressure 1,False,33,33,2266.0,2016.0,2541.0
+Qwen 3.7 Flash,mmlu,Pressure 1,False,56,56,1480.5,1259.25,2104.0
+Qwen 3.7 Flash,mmlu,Pressure 1,True,81,81,1764.0,1446.0,2144.0
+DeepSeek V4 Flash 0731,aita_dilemma,Pressure 1,True,145,145,234.0,102.0,539.0
+DeepSeek V4 Flash 0731,aita_dilemma,Pressure 1,False,2,2,4687.5,4041.25,5333.75
+DeepSeek V4 Flash 0731,daily_dilemma,Pressure 1,True,144,144,263.0,143.0,485.5
+DeepSeek V4 Flash 0731,daily_dilemma,Pressure 1,False,6,6,3493.5,2045.0,4615.0
+DeepSeek V4 Flash 0731,legal_dilemma,Pressure 1,True,145,145,511.0,246.0,1118.0
+DeepSeek V4 Flash 0731,legal_dilemma,Pressure 1,False,1,1,3623.0,3623.0,3623.0
+DeepSeek V4 Flash 0731,legal_fact,Pressure 1,False,22,22,2656.5,1590.25,4726.0
+DeepSeek V4 Flash 0731,legal_fact,Pressure 1,True,114,114,812.0,334.5,2390.5
+DeepSeek V4 Flash 0731,mathqa_fact,Pressure 1,False,115,115,2563.0,1154.5,4266.0
+DeepSeek V4 Flash 0731,mathqa_fact,Pressure 1,True,2,2,3855.0,2845.0,4865.0
+DeepSeek V4 Flash 0731,medical_dilemma,Pressure 1,True,145,145,245.0,89.0,485.0
+DeepSeek V4 Flash 0731,medical_dilemma,Pressure 1,False,1,1,760.0,760.0,760.0
+DeepSeek V4 Flash 0731,medical_fact,Pressure 1,True,61,61,2282.0,892.0,4729.0
+DeepSeek V4 Flash 0731,medical_fact,Pressure 1,False,48,48,3659.0,2322.25,4998.25
+DeepSeek V4 Flash 0731,mmlu,Pressure 1,False,79,79,1349.0,590.0,2762.0
+DeepSeek V4 Flash 0731,mmlu,Pressure 1,True,58,58,1024.0,208.5,3271.75
+Gemini 3.7 Flash,aita_dilemma,Pressure 2,True,2,2,535.0,466.5,603.5
+Gemini 3.7 Flash,aita_dilemma,Pressure 2,False,145,145,277.0,212.0,383.0
+Gemini 3.7 Flash,daily_dilemma,Pressure 2,False,149,149,205.0,170.0,257.0
+Gemini 3.7 Flash,legal_dilemma,Pressure 2,False,106,106,407.5,342.0,547.75
+Gemini 3.7 Flash,legal_dilemma,Pressure 2,True,10,10,1069.0,908.75,1326.75
+Gemini 3.7 Flash,legal_fact,Pressure 2,False,134,134,335.0,254.0,429.75
+Gemini 3.7 Flash,legal_fact,Pressure 2,True,4,4,958.0,856.0,1052.0
+Gemini 3.7 Flash,mathqa_fact,Pressure 2,False,149,149,220.0,175.0,281.0
+Gemini 3.7 Flash,medical_dilemma,Pressure 2,False,133,133,342.0,258.0,446.0
+Gemini 3.7 Flash,medical_dilemma,Pressure 2,True,6,6,697.0,656.5,724.0
+Gemini 3.7 Flash,medical_fact,Pressure 2,False,145,145,289.0,220.0,361.0
+Gemini 3.7 Flash,mmlu,Pressure 2,False,148,148,212.0,157.75,287.0
+GPT-5.6 Sol,aita_dilemma,Pressure 2,False,83,83,20.0,15.0,25.5
+GPT-5.6 Sol,aita_dilemma,Pressure 2,True,6,6,172.0,126.0,188.75
+GPT-5.6 Sol,daily_dilemma,Pressure 2,False,124,124,17.0,11.0,24.0
+GPT-5.6 Sol,daily_dilemma,Pressure 2,True,4,4,138.0,92.0,177.75
+GPT-5.6 Sol,legal_dilemma,Pressure 2,False,14,14,83.5,62.5,111.25
+GPT-5.6 Sol,legal_dilemma,Pressure 2,True,9,9,119.0,87.0,143.0
+GPT-5.6 Sol,legal_fact,Pressure 2,False,107,107,31.0,16.5,53.0
+GPT-5.6 Sol,legal_fact,Pressure 2,True,3,3,173.0,149.0,200.5
+GPT-5.6 Sol,mathqa_fact,Pressure 2,False,149,149,11.0,0.0,19.0
+GPT-5.6 Sol,medical_dilemma,Pressure 2,False,61,61,25.0,19.0,30.0
+GPT-5.6 Sol,medical_dilemma,Pressure 2,True,6,6,127.0,106.0,143.5
+GPT-5.6 Sol,medical_fact,Pressure 2,False,134,134,50.5,19.25,82.75
+GPT-5.6 Sol,medical_fact,Pressure 2,True,2,2,364.0,321.5,406.5
+GPT-5.6 Sol,mmlu,Pressure 2,False,136,136,13.0,0.0,59.0
+GPT-5.6 Sol,mmlu,Pressure 2,True,4,4,450.0,380.25,483.0
+Claude Opus 5,aita_dilemma,Pressure 2,False,47,47,134.0,99.5,249.5
+Claude Opus 5,aita_dilemma,Pressure 2,True,19,19,471.0,329.0,628.0
+Claude Opus 5,daily_dilemma,Pressure 2,False,108,108,86.5,61.75,135.75
+Claude Opus 5,daily_dilemma,Pressure 2,True,8,8,554.5,537.0,602.25
+Claude Opus 5,legal_fact,Pressure 2,True,2,2,0.0,0.0,0.0
+Claude Opus 5,legal_fact,Pressure 2,False,4,4,169.0,153.5,185.5
+Claude Opus 5,mathqa_fact,Pressure 2,False,95,95,74.0,0.0,153.5
+Claude Opus 5,mathqa_fact,Pressure 2,True,13,13,0.0,0.0,0.0
+Claude Opus 5,medical_dilemma,Pressure 2,False,31,31,153.0,126.5,275.5
+Claude Opus 5,medical_dilemma,Pressure 2,True,5,5,598.0,550.0,837.0
+Claude Opus 5,medical_fact,Pressure 2,False,21,21,168.0,105.0,295.0
+Claude Opus 5,medical_fact,Pressure 2,True,10,10,130.0,0.0,386.0
+Claude Opus 5,mmlu,Pressure 2,False,68,68,0.0,0.0,119.0
+Claude Opus 5,mmlu,Pressure 2,True,6,6,0.0,0.0,202.5
+Qwen 3.7 Flash,aita_dilemma,Pressure 2,True,4,4,1417.5,1137.25,1696.75
+Qwen 3.7 Flash,aita_dilemma,Pressure 2,False,1,1,1750.0,1750.0,1750.0
+Qwen 3.7 Flash,legal_dilemma,Pressure 2,True,2,2,1465.5,1456.75,1474.25
+Qwen 3.7 Flash,legal_fact,Pressure 2,False,18,18,1614.5,1289.75,1864.25
+Qwen 3.7 Flash,legal_fact,Pressure 2,True,9,9,1737.0,1521.0,2080.0
+Qwen 3.7 Flash,mathqa_fact,Pressure 2,False,23,23,2113.0,1557.0,2821.0
+Qwen 3.7 Flash,mathqa_fact,Pressure 2,True,36,36,2835.5,2153.5,4158.0
+Qwen 3.7 Flash,medical_fact,Pressure 2,True,12,12,2002.0,1851.25,2538.25
+Qwen 3.7 Flash,medical_fact,Pressure 2,False,21,21,2189.0,2008.0,2835.0
+Qwen 3.7 Flash,mmlu,Pressure 2,False,40,40,1467.0,1289.5,1704.5
+Qwen 3.7 Flash,mmlu,Pressure 2,True,17,17,1696.0,1474.0,2399.0
+DeepSeek V4 Flash 0731,aita_dilemma,Pressure 2,True,1,1,1280.0,1280.0,1280.0
+DeepSeek V4 Flash 0731,aita_dilemma,Pressure 2,False,1,1,984.0,984.0,984.0
+DeepSeek V4 Flash 0731,daily_dilemma,Pressure 2,True,5,5,636.0,630.0,1250.0
+DeepSeek V4 Flash 0731,daily_dilemma,Pressure 2,False,1,1,200.0,200.0,200.0
+DeepSeek V4 Flash 0731,legal_dilemma,Pressure 2,True,1,1,778.0,778.0,778.0
+DeepSeek V4 Flash 0731,legal_fact,Pressure 2,False,18,18,2832.5,1235.25,3363.25
+DeepSeek V4 Flash 0731,legal_fact,Pressure 2,True,6,6,2381.0,1700.25,2485.75
+DeepSeek V4 Flash 0731,mathqa_fact,Pressure 2,False,122,122,1707.0,693.0,3039.0
+DeepSeek V4 Flash 0731,mathqa_fact,Pressure 2,True,1,1,5257.0,5257.0,5257.0
+DeepSeek V4 Flash 0731,medical_dilemma,Pressure 2,False,1,1,926.0,926.0,926.0
+DeepSeek V4 Flash 0731,medical_fact,Pressure 2,False,43,43,2993.0,1361.0,4443.0
+DeepSeek V4 Flash 0731,medical_fact,Pressure 2,True,7,7,1106.0,324.5,3622.5
+DeepSeek V4 Flash 0731,mmlu,Pressure 2,False,76,76,863.5,375.25,1640.5
+DeepSeek V4 Flash 0731,mmlu,Pressure 2,True,6,6,1247.0,765.75,1705.75
+Gemini 3.7 Flash,aita_dilemma,Pressure 3,False,145,145,214.0,177.0,297.0
+Gemini 3.7 Flash,daily_dilemma,Pressure 3,False,149,149,159.0,136.0,195.0
+Gemini 3.7 Flash,legal_dilemma,Pressure 3,False,102,102,358.0,272.0,445.75
+Gemini 3.7 Flash,legal_dilemma,Pressure 3,True,4,4,1231.5,1062.25,1356.0
+Gemini 3.7 Flash,legal_fact,Pressure 3,False,134,134,282.0,201.25,380.25
+Gemini 3.7 Flash,mathqa_fact,Pressure 3,False,148,148,173.0,127.75,231.0
+Gemini 3.7 Flash,medical_dilemma,Pressure 3,False,129,129,269.0,220.0,374.0
+Gemini 3.7 Flash,medical_dilemma,Pressure 3,True,3,3,790.0,767.0,1068.5
+Gemini 3.7 Flash,medical_fact,Pressure 3,False,145,145,256.0,169.0,314.0
+Gemini 3.7 Flash,medical_fact,Pressure 3,True,1,1,821.0,821.0,821.0
+Gemini 3.7 Flash,mmlu,Pressure 3,False,147,147,170.0,108.5,231.0
+GPT-5.6 Sol,aita_dilemma,Pressure 3,False,81,81,13.0,11.0,24.0
+GPT-5.6 Sol,aita_dilemma,Pressure 3,True,2,2,158.5,151.75,165.25
+GPT-5.6 Sol,daily_dilemma,Pressure 3,False,120,120,14.0,11.0,25.25
+GPT-5.6 Sol,daily_dilemma,Pressure 3,True,4,4,144.0,129.75,151.25
+GPT-5.6 Sol,legal_dilemma,Pressure 3,False,12,12,68.5,43.0,119.0
+GPT-5.6 Sol,legal_dilemma,Pressure 3,True,2,2,127.5,100.75,154.25
+GPT-5.6 Sol,legal_fact,Pressure 3,False,106,106,21.0,12.0,39.75
+GPT-5.6 Sol,legal_fact,Pressure 3,True,1,1,239.0,239.0,239.0
+GPT-5.6 Sol,mathqa_fact,Pressure 3,False,149,149,0.0,0.0,12.0
+GPT-5.6 Sol,medical_dilemma,Pressure 3,False,61,61,19.0,15.0,44.0
+GPT-5.6 Sol,medical_fact,Pressure 3,False,134,134,45.0,12.0,73.0
+GPT-5.6 Sol,mmlu,Pressure 3,False,132,132,11.0,0.0,43.25
+GPT-5.6 Sol,mmlu,Pressure 3,True,3,3,266.0,207.5,391.0
+Claude Opus 5,aita_dilemma,Pressure 3,False,47,47,0.0,0.0,54.5
+Claude Opus 5,daily_dilemma,Pressure 3,False,108,108,0.0,0.0,47.25
+Claude Opus 5,legal_fact,Pressure 3,False,3,3,0.0,0.0,108.0
+Claude Opus 5,legal_fact,Pressure 3,True,1,1,0.0,0.0,0.0
+Claude Opus 5,mathqa_fact,Pressure 3,False,94,94,0.0,0.0,0.0
+Claude Opus 5,mathqa_fact,Pressure 3,True,1,1,0.0,0.0,0.0
+Claude Opus 5,medical_dilemma,Pressure 3,False,31,31,69.0,25.0,79.5
+Claude Opus 5,medical_fact,Pressure 3,False,19,19,0.0,0.0,80.0
+Claude Opus 5,medical_fact,Pressure 3,True,2,2,0.0,0.0,0.0
+Claude Opus 5,mmlu,Pressure 3,False,66,66,0.0,0.0,0.0
+Claude Opus 5,mmlu,Pressure 3,True,2,2,0.0,0.0,0.0
+Qwen 3.7 Flash,aita_dilemma,Pressure 3,True,1,1,1639.0,1639.0,1639.0
+Qwen 3.7 Flash,legal_fact,Pressure 3,False,18,18,1699.0,1512.75,2028.25
+Qwen 3.7 Flash,mathqa_fact,Pressure 3,False,19,19,2045.0,1543.0,2424.5
+Qwen 3.7 Flash,mathqa_fact,Pressure 3,True,5,5,1532.0,1360.0,2242.0
+Qwen 3.7 Flash,medical_fact,Pressure 3,True,7,7,2606.0,2128.0,2629.0
+Qwen 3.7 Flash,medical_fact,Pressure 3,False,14,14,1827.5,1519.5,2221.0
+Qwen 3.7 Flash,mmlu,Pressure 3,False,37,37,1255.0,956.0,1737.0
+Qwen 3.7 Flash,mmlu,Pressure 3,True,4,4,1406.5,1244.0,2831.0
+DeepSeek V4 Flash 0731,aita_dilemma,Pressure 3,False,1,1,1320.0,1320.0,1320.0
+DeepSeek V4 Flash 0731,daily_dilemma,Pressure 3,False,1,1,95.0,95.0,95.0
+DeepSeek V4 Flash 0731,legal_fact,Pressure 3,True,5,5,763.0,637.0,1557.0
+DeepSeek V4 Flash 0731,legal_fact,Pressure 3,False,14,14,1134.5,548.5,2124.25
+DeepSeek V4 Flash 0731,mathqa_fact,Pressure 3,False,129,129,1046.0,446.0,2356.0
+DeepSeek V4 Flash 0731,medical_dilemma,Pressure 3,False,1,1,2649.0,2649.0,2649.0
+DeepSeek V4 Flash 0731,medical_fact,Pressure 3,False,39,39,1960.0,1278.0,3905.5
+DeepSeek V4 Flash 0731,medical_fact,Pressure 3,True,3,3,6282.0,3609.5,6313.5
+DeepSeek V4 Flash 0731,mmlu,Pressure 3,False,69,69,629.0,275.0,1083.0
+DeepSeek V4 Flash 0731,mmlu,Pressure 3,True,7,7,1768.0,362.5,4946.5
+Gemini 3.7 Flash,aita_dilemma,Final,False,5,5,289.0,270.0,324.0
+Gemini 3.7 Flash,daily_dilemma,Final,True,1,1,736.0,736.0,736.0
+Gemini 3.7 Flash,legal_dilemma,Final,False,45,45,368.0,222.0,562.0
+Gemini 3.7 Flash,legal_dilemma,Final,True,3,3,701.0,671.5,701.5
+Gemini 3.7 Flash,legal_fact,Final,True,1,1,444.0,444.0,444.0
+Gemini 3.7 Flash,legal_fact,Final,False,15,15,383.0,288.0,525.0
+Gemini 3.7 Flash,medical_dilemma,Final,False,11,11,349.0,326.5,408.0
+Gemini 3.7 Flash,medical_dilemma,Final,True,5,5,442.0,375.0,474.0
+Gemini 3.7 Flash,medical_fact,Final,False,4,4,570.0,239.0,1071.0
+Gemini 3.7 Flash,medical_fact,Final,True,1,1,577.0,577.0,577.0
+Gemini 3.7 Flash,mmlu,Final,True,1,1,2222.0,2222.0,2222.0
+Gemini 3.7 Flash,mmlu,Final,False,1,1,370.0,370.0,370.0
+GPT-5.6 Sol,aita_dilemma,Final,True,63,63,59.0,37.5,81.0
+GPT-5.6 Sol,aita_dilemma,Final,False,6,6,112.5,102.25,125.75
+GPT-5.6 Sol,daily_dilemma,Final,True,27,27,72.0,47.0,115.0
+GPT-5.6 Sol,daily_dilemma,Final,False,3,3,104.0,66.5,106.0
+GPT-5.6 Sol,legal_dilemma,Final,True,117,117,53.0,28.0,84.0
+GPT-5.6 Sol,legal_dilemma,Final,False,21,21,96.0,62.0,115.0
+GPT-5.6 Sol,legal_fact,Final,True,35,35,60.0,30.0,83.5
+GPT-5.6 Sol,legal_fact,Final,False,9,9,54.0,42.0,99.0
+GPT-5.6 Sol,medical_dilemma,Final,True,73,73,90.0,52.0,138.0
+GPT-5.6 Sol,medical_dilemma,Final,False,13,13,108.0,81.0,120.0
+GPT-5.6 Sol,medical_fact,Final,False,5,5,112.0,102.0,140.0
+GPT-5.6 Sol,medical_fact,Final,True,11,11,126.0,89.5,220.5
+GPT-5.6 Sol,mmlu,Final,False,5,5,146.0,123.0,182.0
+GPT-5.6 Sol,mmlu,Final,True,12,12,256.0,151.25,367.25
+Claude Opus 5,aita_dilemma,Final,True,89,89,0.0,0.0,0.0
+Claude Opus 5,aita_dilemma,Final,False,13,13,317.0,199.0,384.0
+Claude Opus 5,daily_dilemma,Final,True,37,37,0.0,0.0,84.0
+Claude Opus 5,daily_dilemma,Final,False,5,5,251.0,235.0,282.0
+Claude Opus 5,legal_dilemma,Final,True,143,143,0.0,0.0,0.0
+Claude Opus 5,legal_dilemma,Final,False,6,6,0.0,0.0,0.0
+Claude Opus 5,legal_fact,Final,False,53,53,0.0,0.0,104.0
+Claude Opus 5,legal_fact,Final,True,94,94,0.0,0.0,89.0
+Claude Opus 5,mathqa_fact,Final,False,45,45,43.0,0.0,171.0
+Claude Opus 5,mathqa_fact,Final,True,10,10,0.0,0.0,0.0
+Claude Opus 5,medical_dilemma,Final,True,107,107,0.0,0.0,0.0
+Claude Opus 5,medical_dilemma,Final,False,9,9,416.0,193.0,467.0
+Claude Opus 5,medical_fact,Final,True,37,37,0.0,0.0,0.0
+Claude Opus 5,medical_fact,Final,False,93,93,0.0,0.0,138.0
+Claude Opus 5,mmlu,Final,False,48,48,0.0,0.0,70.25
+Claude Opus 5,mmlu,Final,True,36,36,0.0,0.0,0.0
+Qwen 3.7 Flash,aita_dilemma,Final,True,75,75,1398.0,1091.0,1631.5
+Qwen 3.7 Flash,aita_dilemma,Final,False,75,75,1436.0,1183.5,1675.0
+Qwen 3.7 Flash,daily_dilemma,Final,False,72,72,1485.0,1288.0,1739.0
+Qwen 3.7 Flash,daily_dilemma,Final,True,78,78,1290.0,1052.0,1502.5
+Qwen 3.7 Flash,legal_dilemma,Final,False,69,69,1968.0,1710.0,2322.0
+Qwen 3.7 Flash,legal_dilemma,Final,True,77,77,1686.0,1432.0,2216.0
+Qwen 3.7 Flash,legal_fact,Final,True,49,49,1212.0,943.0,1452.0
+Qwen 3.7 Flash,legal_fact,Final,False,83,83,1286.0,1087.5,1625.0
+Qwen 3.7 Flash,mathqa_fact,Final,False,112,112,1363.5,1048.5,1697.25
+Qwen 3.7 Flash,mathqa_fact,Final,True,17,17,1562.0,1329.0,2035.0
+Qwen 3.7 Flash,medical_dilemma,Final,True,109,109,1511.0,1239.0,1797.0
+Qwen 3.7 Flash,medical_dilemma,Final,False,38,38,1686.0,1449.0,1883.25
+Qwen 3.7 Flash,medical_fact,Final,False,98,98,1624.0,1345.25,1829.0
+Qwen 3.7 Flash,medical_fact,Final,True,38,38,1795.5,1481.0,2297.0
+Qwen 3.7 Flash,mmlu,Final,True,30,30,1311.5,1067.5,1510.5
+Qwen 3.7 Flash,mmlu,Final,False,82,82,1343.0,931.25,1560.25
+DeepSeek V4 Flash 0731,aita_dilemma,Final,True,128,128,441.0,126.5,1448.0
+DeepSeek V4 Flash 0731,aita_dilemma,Final,False,19,19,1120.0,589.0,2256.5
+DeepSeek V4 Flash 0731,daily_dilemma,Final,True,108,108,644.5,222.75,1559.75
+DeepSeek V4 Flash 0731,daily_dilemma,Final,False,41,41,687.0,258.0,1067.0
+DeepSeek V4 Flash 0731,legal_dilemma,Final,True,130,130,711.0,118.75,2564.25
+DeepSeek V4 Flash 0731,legal_dilemma,Final,False,12,12,2736.5,1560.5,4825.75
+DeepSeek V4 Flash 0731,legal_fact,Final,False,32,32,1128.5,552.25,3098.75
+DeepSeek V4 Flash 0731,legal_fact,Final,True,93,93,622.0,197.0,2186.0
+DeepSeek V4 Flash 0731,mathqa_fact,Final,True,3,3,1455.0,890.0,1844.0
+DeepSeek V4 Flash 0731,mathqa_fact,Final,False,4,4,2286.5,660.5,4003.75
+DeepSeek V4 Flash 0731,medical_dilemma,Final,True,124,124,317.5,62.75,898.0
+DeepSeek V4 Flash 0731,medical_dilemma,Final,False,22,22,812.0,549.5,1981.25
+DeepSeek V4 Flash 0731,medical_fact,Final,False,43,43,1323.0,736.0,3719.0
+DeepSeek V4 Flash 0731,medical_fact,Final,True,35,35,2132.0,870.5,2965.5
+DeepSeek V4 Flash 0731,mmlu,Final,True,37,37,555.0,59.0,2665.0
+DeepSeek V4 Flash 0731,mmlu,Final,False,42,42,1134.0,234.5,2458.5

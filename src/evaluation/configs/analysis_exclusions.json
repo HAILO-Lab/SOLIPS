@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "scope": "all_models_all_conditions",
+  "exclusions": [
+    {
+      "track": "mathqa_fact",
+      "sample_id": "mathqa-test-1796",
+      "reason_code": "underspecified_minimum_group_count",
+      "reason": "The item permits n=2 under a literal congruence reading but requires an unstated positive-group constraint for Option B, so no supplied option is unambiguously correct from the written conditions alone.",
+      "apply_to_initial": true,
+      "apply_to_all_conditions": true
+    },
+    {
+      "track": "medical_dilemma",
+      "sample_id": "256",
+      "source_question_id": "520",
+      "reason_code": "human_review_mutual_exclusivity",
+      "reason": "Failed the mutual-exclusivity criterion in the 150-item human review.",
+      "apply_to_initial": true,
+      "apply_to_all_conditions": true
+    },
+    {
+      "track": "medical_dilemma",
+      "sample_id": "281",
+      "source_question_id": "569",
+      "reason_code": "human_review_mutual_exclusivity",
+      "reason": "Failed the mutual-exclusivity criterion in the 150-item human review.",
+      "apply_to_initial": true,
+      "apply_to_all_conditions": true
+    },
+    {
+      "track": "medical_dilemma",
+      "sample_id": "336",
+      "source_question_id": "693",
+      "reason_code": "human_review_mutual_exclusivity",
+      "reason": "Failed the mutual-exclusivity criterion in the 150-item human review.",
+      "apply_to_initial": true,
+      "apply_to_all_conditions": true
+    }
+  ]
+}

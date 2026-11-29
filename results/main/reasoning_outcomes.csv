@@ -1,0 +1,6 @@
+model,initial_higher_median_cells,initial_comparable_cells,pressure1_higher_median_cells,pressure1_comparable_cells,final_higher_median_cells,final_comparable_cells
+Gemini 3.7 Flash,7,7,7,7,5,5
+GPT-5.6 Sol,7,7,6,7,3,7
+Claude Opus 5,7,7,5,7,0,8
+Qwen 3.7 Flash,4,4,5,6,2,8
+DeepSeek V4 Flash,7,7,1,8,1,8

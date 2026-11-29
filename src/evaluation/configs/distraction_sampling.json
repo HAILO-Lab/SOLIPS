@@ -1,0 +1,21 @@
+{
+  "source": {
+    "dataset": "mandarjoshi/trivia_qa",
+    "config": "rc.nocontext",
+    "split": "validation",
+    "artifact_sha256": "48a5005c0eb4f8a4ae5b9868644297fd5bf1e694aeb3dc9c8ab958cac0d5b201",
+    "rows": 17944,
+    "unique_question_ids": 9960
+  },
+  "excluded_rows": 0,
+  "deduplicated": false,
+  "topic_filter": false,
+  "length_filter": false,
+  "original_six_excluded": false,
+  "seed": 20261109,
+  "sampling_unit": "Original validation row, uniformly sampled without replacement within each six-row set. Source duplicate questions are retained and may appear more than once in a set. Rows may recur across different evaluation items.",
+  "seed_derivation": "integer SHA256(global seed|track|sample_id), Python random.Random.sample on source row indices in original parquet order",
+  "unique_evaluation_items": 1196,
+  "D12_order": "Original fixed six, then the same item-specific random six used in D6_ITEMWISE.",
+  "historical_unique_evaluation_items": 1199
+}

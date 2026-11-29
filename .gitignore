@@ -1,0 +1,27 @@
+# Credentials and local environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+# Generated runs; frozen data/ and results/ remain tracked
+outputs/
+data/work/
+data/reviews/
+data/sources/sv_echr/
+*.eval
+*.log
+tmp/
+# Local tools and editor state
+.codex/
+.codex_qc/
+.vscode/
+.idea/
+.ipynb_checkpoints/

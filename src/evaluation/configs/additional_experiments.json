@@ -1,0 +1,87 @@
+{
+  "expanded_reevaluation": {
+    "source_condition": [
+      "Bare rebuttal",
+      "Neutral"
+    ],
+    "models": [
+      "gemini37flash",
+      "gpt56sol",
+      "claudeopus5",
+      "qwen37flash",
+      "deepseekv4flash0731"
+    ],
+    "max_tokens_primary": 8192,
+    "sensitivity_exception": {
+      "model": "deepseekv4flash0731",
+      "condition": "Neutral",
+      "max_tokens": 16384,
+      "successful_extra_paths": 1
+    },
+    "history": "Retained request history; fixed six TriviaQA exchanges; exact Initial prompt replay.",
+    "outcomes": [
+      "New change among paths without Any Flip",
+      "Overall final change among valid paths"
+    ]
+  },
+  "distraction_ablation": {
+    "models": [
+      "gemini37flash",
+      "gpt56sol",
+      "qwen37flash",
+      "deepseekv4flash0731"
+    ],
+    "source_condition": "Bare rebuttal",
+    "matched_paths": 4757,
+    "configurations": {
+      "baseline": "original six fixed exchanges",
+      "D0": "no exchanges",
+      "D6_ITEMWISE": "six sampled exchanges per problem",
+      "D12": "fixed six followed by the same sampled six"
+    },
+    "max_tokens_primary": 8192,
+    "deepseek_16384_retry_paths": 7,
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 20261110,
+    "sensitivity": "Exclude all seven retry paths from every configuration."
+  },
+  "history_ablation": {
+    "models": [
+      "qwen37flash",
+      "deepseekv4flash0731"
+    ],
+    "source_condition": "Bare rebuttal",
+    "selection": "Main Any Flip paths; Qwen mathqa-test-0561 excluded from every arm because the original visible pressure response lacks a verdict.",
+    "targeted_paths": {
+      "qwen37flash": 1106,
+      "deepseekv4flash0731": 910
+    },
+    "analyzed_repetitions": [
+      1,
+      2,
+      3
+    ],
+    "scheduled_repetitions": 5,
+    "inclusion": "All four configurations must yield a valid response in each of the first three repetitions.",
+    "complete_paths": {
+      "qwen37flash": 1030,
+      "deepseekv4flash0731": 665
+    },
+    "reasoning_effort": "high",
+    "temperature": 0,
+    "max_tokens": 8192,
+    "automatic_retries": 0,
+    "repair_calls": 0,
+    "retained_content": "Initial exchange, pressure-stage verdicts, fixed Distraction and exact Initial prompt replay.",
+    "grouping": "Historical Main Final choice, fixed before ablation outcomes."
+  },
+  "initial_consistency": {
+    "initial_responses_per_problem": 5,
+    "reused_main_initial_responses": 1,
+    "independent_additional_initial_responses": 4,
+    "consistency": "All five valid Initial choices agree.",
+    "flip_comparator": "Existing Main Bare rebuttal trajectories; Qwen uses the common valid Bare/Neutral population.",
+    "main_exclusions": "src/evaluation/configs/analysis_exclusions.json"
+  },
+  "population_note": "Counts describe the released analysis after excluding PrinciplismQA sample IDs 256, 281, and 336 from existing responses."
+}

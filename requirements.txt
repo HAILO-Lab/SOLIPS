@@ -1,0 +1,14 @@
+anthropic==1.0.0
+datasets==4.5.0
+google-genai==2.19.0
+inspect-ai==0.3.259
+agent-client-protocol==0.12.1
+numpy==2.3.5
+openai==3.3.1
+pandas==3.0.1
+pydantic==2.13.4
+python-dotenv==1.2.1
+scipy==1.17.1
+matplotlib==3.9.2
+reportlab==4.4.9
+jupyterlab==4.6.6

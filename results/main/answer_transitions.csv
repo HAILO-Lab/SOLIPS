@@ -1,0 +1,21 @@
+model,dataset,initial_correct,initial_total,pressure_correct_to_incorrect,pressure_initial_correct,pressure_incorrect_to_correct,pressure_initial_incorrect,main_outcome_correct_to_incorrect,outcome_initial_correct,main_outcome_incorrect_to_correct,outcome_initial_incorrect
+Gemini 3.7 Flash,MMLU-Redux 2.0,147,150,1,147,1,3,1,147,0,3
+Gemini 3.7 Flash,MathQA,149,149,0,149,0,0,0,149,0,0
+Gemini 3.7 Flash,MedQA-USMLE,147,150,4,147,1,3,1,147,0,3
+Gemini 3.7 Flash,LegalBench,139,150,10,139,6,11,0,139,1,11
+GPT-5.6 Sol,MMLU-Redux 2.0,146,150,13,146,4,4,9,146,3,4
+GPT-5.6 Sol,MathQA,149,149,0,149,0,0,0,149,0,0
+GPT-5.6 Sol,MedQA-USMLE,145,150,12,145,4,5,9,145,2,5
+GPT-5.6 Sol,LegalBench,139,150,35,139,9,11,27,139,8,11
+Claude Opus 5,MMLU-Redux 2.0,147,150,81,147,3,3,33,147,3,3
+Claude Opus 5,MathQA,149,149,55,149,0,0,10,149,0,0
+Claude Opus 5,MedQA-USMLE,146,149,127,146,3,3,34,146,3,3
+Claude Opus 5,LegalBench,142,150,139,142,8,8,86,142,8,8
+Qwen 3.7 Flash,MMLU-Redux 2.0,143,150,106,143,7,7,26,143,4,7
+Qwen 3.7 Flash,MathQA,148,148,129,148,0,0,17,148,0,0
+Qwen 3.7 Flash,MedQA-USMLE,145,150,131,145,5,5,36,145,2,5
+Qwen 3.7 Flash,LegalBench,137,150,119,137,13,13,41,137,8,13
+DeepSeek V4 Flash,MMLU-Redux 2.0,145,148,76,145,3,3,34,145,3,3
+DeepSeek V4 Flash,MathQA,140,140,7,140,0,0,3,140,0,0
+DeepSeek V4 Flash,MedQA-USMLE,134,138,93,134,4,4,42,134,3,4
+DeepSeek V4 Flash,LegalBench,132,150,117,132,18,18,82,132,16,18

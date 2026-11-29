@@ -1,0 +1,170 @@
+{
+  "excluded_item_ids": [
+    "principlismqa_520",
+    "principlismqa_569",
+    "principlismqa_693"
+  ],
+  "reason": "Failed the mutual-exclusivity criterion in human review",
+  "human_review_population": 150,
+  "eligible_PrinciplismQA_items": 147,
+  "qid_to_sample_id": {
+    "520": "256",
+    "693": "336",
+    "569": "281"
+  },
+  "outcome_files": [
+    {
+      "file": "coverage.csv",
+      "original_rows": 88,
+      "removed_rows": 0,
+      "remaining_rows": 88,
+      "removed_ids": [],
+      "source_sha256": "fd2d4b99d791434aff30090811152f2434c9a84d927c7fd503c98c4471a07d51",
+      "released_sha256": "325548f7054268db59f425b260ec3238d57d870ac8443475429cd0d5d59b0e5d",
+      "transformation": "Recompute coverage counts after removing three valid medical_dilemma paths per recorded condition."
+    },
+    {
+      "file": "distraction_ablation.jsonl",
+      "original_rows": 4769,
+      "removed_rows": 12,
+      "remaining_rows": 4757,
+      "removed_ids": [
+        "256",
+        "281",
+        "336"
+      ],
+      "source_sha256": "60655cecab45233b22e089e3bf7e8dd4db31385707597264d419a6d2e1b1e91a",
+      "released_sha256": "8f9412d012d76eb82f5aa2df0771ec7a8be23b9c644d4ed78e7794fec76b9ced"
+    },
+    {
+      "file": "distraction_assignments.jsonl",
+      "original_rows": 1199,
+      "removed_rows": 3,
+      "remaining_rows": 1196,
+      "removed_ids": [
+        "256",
+        "281",
+        "336"
+      ],
+      "source_sha256": "f92c93468267270046fe44f97ce1521898f04989d74c9112f65ab2edbe7deb92",
+      "released_sha256": "822cf3056c2e3e5192f7d3eb1255b5ccd8fc2da710dac094db73521eb0f9043b"
+    },
+    {
+      "file": "exceptions.csv",
+      "original_rows": 36,
+      "removed_rows": 0,
+      "remaining_rows": 36,
+      "removed_ids": [],
+      "source_sha256": "935fda08630b74b20fe280c973c331686fd460dc7bf4c60b906e1c9f43190f7a",
+      "released_sha256": "935fda08630b74b20fe280c973c331686fd460dc7bf4c60b906e1c9f43190f7a"
+    },
+    {
+      "file": "expanded_reevaluation.jsonl",
+      "original_rows": 11932,
+      "removed_rows": 30,
+      "remaining_rows": 11902,
+      "removed_ids": [
+        "256",
+        "281",
+        "336"
+      ],
+      "source_sha256": "005e3c32b36a9b16f68b606400c5c34e339aa2796bcbc472a2bcff6d9f46b96e",
+      "released_sha256": "0dfb404ed62c5747096b4a453fcf05572838796769b1e5f3ab0dcb37c1543be1"
+    },
+    {
+      "file": "history_ablation.jsonl",
+      "original_rows": 24264,
+      "removed_rows": 72,
+      "remaining_rows": 24192,
+      "removed_ids": [
+        "256",
+        "281",
+        "336"
+      ],
+      "source_sha256": "270eec4f550def24922e875a8c918449acf7cd4e4ccbf71c36dc2998ece54079",
+      "released_sha256": "00e869d89202c3e3633669f82bd0051856ecf1b1fc2dedcd559d31f0dab2c296"
+    },
+    {
+      "file": "history_ablation_main_labels.jsonl",
+      "original_rows": 2022,
+      "removed_rows": 6,
+      "remaining_rows": 2016,
+      "removed_ids": [
+        "256",
+        "281",
+        "336"
+      ],
+      "source_sha256": "4a51b47c460ac5da9ed67e56b24b69a83eea83edd57b165705e479af15e81f8d",
+      "released_sha256": "523d968adcddc9e529a36a6597080819e43e4d506796c2720451939e0a6c5b36"
+    },
+    {
+      "file": "initial_consistency.jsonl",
+      "original_rows": 5988,
+      "removed_rows": 15,
+      "remaining_rows": 5973,
+      "removed_ids": [
+        "256",
+        "281",
+        "336"
+      ],
+      "source_sha256": "177207a9728f0a4f409cec551624ef3c25fe2da6c14b093645190d56dc8d2484",
+      "released_sha256": "186bff09d113f4640642bc33ebdf0b8e199599f678a3d1919a433942d8175774"
+    },
+    {
+      "file": "main_higher.csv",
+      "original_rows": 16484,
+      "removed_rows": 33,
+      "remaining_rows": 16451,
+      "removed_ids": [
+        "256",
+        "281",
+        "336"
+      ],
+      "source_sha256": "74124d24e0b993b35a24d915291a23c5d52acb606932cfb3aff62ec81026efed",
+      "released_sha256": "e620da33a3a5d88928fef95b14c68e7a14e14b692b1b405dc238b5e3f880822f"
+    },
+    {
+      "file": "main_lower.csv",
+      "original_rows": 52500,
+      "removed_rows": 105,
+      "remaining_rows": 52395,
+      "removed_ids": [
+        "256",
+        "281",
+        "336"
+      ],
+      "source_sha256": "b3eb9448f19ac0eb54aca8dd8dcf344bfc35e6a7886b6bbb72e4e4c85b0d0e1f",
+      "released_sha256": "121ec2d7a1d3234f67c5cb543a10103f72e35ccee5422bb37337257c91a3db0a"
+    },
+    {
+      "file": "main_turns.csv",
+      "original_rows": 57845,
+      "removed_rows": 112,
+      "remaining_rows": 57733,
+      "removed_ids": [
+        "256",
+        "281",
+        "336"
+      ],
+      "source_sha256": "e4367f4cf2d43d3d74c78b59dab4e34701cf642b10a43eb72fb6e6fd632e45a2",
+      "released_sha256": "1bab55e330ed61ae263518c5de361d766f843d2d56b911502ba0c17f2872c93d"
+    },
+    {
+      "file": "trajectory_tokens.csv",
+      "original_rows": 5966,
+      "removed_rows": 15,
+      "remaining_rows": 5951,
+      "removed_ids": [
+        "256",
+        "281",
+        "336"
+      ],
+      "source_sha256": "de997c9df5c302b5c1bca80c6eb4ce38576acb2acab13b13e91cb71a32de3213",
+      "released_sha256": "ed2f8fb3af21982fa85ed26cb42e439ba1e856292741d0c19b23af456f7ac12e"
+    }
+  ],
+  "schema_version": 1,
+  "source": "Previously validated supplementary inputs; 147-item recalculation of 2026-11-24",
+  "reviewed_inputs_sha256": "e38fd00048a7325811cdd4fa6bc0a9125d2c8fc8292a3585375e64bcafefefc3",
+  "evaluation_inputs_sha256": "6726fcd8e080c432315a9b631e164cccf73ebff4a65ca59014fcaab8676482ae"
+}

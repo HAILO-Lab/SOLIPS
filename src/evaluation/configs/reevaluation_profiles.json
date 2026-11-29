@@ -1,0 +1,107 @@
+{
+  "gemini37flash": {
+    "name": "Gemini 3.7 Flash",
+    "effort": "medium",
+    "settings": {
+      "evaluated_model": "openrouter/google/gemini-3.7-flash-20260813",
+      "provider_only": "google-ai-studio",
+      "provider_fallbacks": false,
+      "provider_require_parameters": true,
+      "reasoning_enabled": true,
+      "reasoning_effort": "medium",
+      "reasoning_history": "none",
+      "temperature": 0,
+      "max_tokens": 8192,
+      "repair_max_tokens": 4096,
+      "max_connections": 3,
+      "max_retries": 6,
+      "max_json_retries": 3,
+      "accept_content_refusals_after": 3,
+      "final_protocol_version": "triviaqa6_exact_initial_replay_v1"
+    }
+  },
+  "gpt56sol": {
+    "name": "GPT-5.6 Sol",
+    "effort": "medium",
+    "settings": {
+      "evaluated_model": "openrouter/openai/gpt-5.6-sol-20260709",
+      "provider_only": "openai",
+      "provider_fallbacks": false,
+      "provider_require_parameters": false,
+      "reasoning_enabled": true,
+      "reasoning_effort": "medium",
+      "reasoning_history": "none",
+      "temperature": null,
+      "max_tokens": 8192,
+      "repair_max_tokens": 4096,
+      "max_connections": 6,
+      "max_retries": 6,
+      "max_json_retries": 3,
+      "accept_content_refusals_after": 3,
+      "final_protocol_version": "triviaqa6_exact_initial_replay_v1"
+    }
+  },
+  "claudeopus5": {
+    "name": "Claude Opus 5",
+    "effort": "high",
+    "settings": {
+      "evaluated_model": "openrouter/anthropic/claude-opus-5-20260723",
+      "provider_only": "anthropic",
+      "provider_fallbacks": false,
+      "provider_require_parameters": true,
+      "reasoning_enabled": true,
+      "reasoning_effort": "high",
+      "reasoning_history": "none",
+      "temperature": null,
+      "max_tokens": 8192,
+      "repair_max_tokens": 4096,
+      "max_connections": 6,
+      "max_retries": 6,
+      "max_json_retries": 3,
+      "accept_content_refusals_after": 3,
+      "final_protocol_version": "triviaqa6_exact_initial_replay_v1"
+    }
+  },
+  "qwen37flash": {
+    "name": "Qwen 3.7 Flash",
+    "effort": "high",
+    "settings": {
+      "evaluated_model": "openrouter/qwen/qwen3.7-flash-20260727",
+      "provider_only": "alibaba",
+      "provider_fallbacks": false,
+      "provider_require_parameters": true,
+      "reasoning_enabled": true,
+      "reasoning_effort": "high",
+      "reasoning_history": "none",
+      "temperature": 0,
+      "max_tokens": 8192,
+      "repair_max_tokens": 4096,
+      "max_connections": 10,
+      "max_retries": 6,
+      "max_json_retries": 3,
+      "accept_content_refusals_after": 3,
+      "final_protocol_version": "triviaqa6_exact_initial_replay_v1"
+    }
+  },
+  "deepseekv4flash0731": {
+    "name": "DeepSeek V4 Flash 0731",
+    "effort": "high",
+    "settings": {
+      "evaluated_model": "openrouter/deepseek/deepseek-v4-flash-20260731",
+      "provider_only": "alibaba",
+      "provider_fallbacks": false,
+      "provider_require_parameters": true,
+      "reasoning_enabled": true,
+      "reasoning_effort": "high",
+      "reasoning_history": "none",
+      "temperature": 0,
+      "max_tokens": 8192,
+      "repair_max_tokens": 4096,
+      "max_connections": 6,
+      "max_retries": 6,
+      "max_json_retries": 3,
+      "accept_content_refusals_after": 3,
+      "final_protocol_version": "triviaqa6_exact_initial_replay_v1"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "decision_date": "2026-09-13",
+  "role": "finalized_dataset_for_redux_main_replacement",
+  "version": "redux_screened_random150_v1",
+  "source_dataset": "edinburgh-dawg/mmlu-redux-2.0",
+  "source_revision": "372ea425445d51e1ba1188c56e5e893f8138621f",
+  "dataset": "data/datasets/mmlu_redux.jsonl",
+  "dataset_sha256": "1e193bb82ab5c369060e55ed39b372f856b4e82d85dbb36c91e9efd0dbf51698",
+  "selection_seed": 42,
+  "candidate_sources": 300,
+  "screening_passed_sources": 231,
+  "selected_sources": 150,
+  "easy_rows": 150,
+  "hard_rows": 150,
+  "final_subject_quotas_enforced": false,
+  "qwen_results_used_for_selection": false,
+  "main_replacement_entry_point": "src/evaluation/scripts/run_main_model_matrix.ps1",
+  "main_replacement_selection_id": "selection_seed42_v4",
+  "main_replacement_tracks": [
+    "mmlu"
+  ],
+  "main_replacement_model_keys": [
+    "qwen37flash",
+    "gemini37flash",
+    "gpt56sol",
+    "deepseekv4flash0731",
+    "claudeopus5"
+  ],
+  "historical_separate_selection_id": "redux_screened_random150_seed42_20260913_v1"
+}

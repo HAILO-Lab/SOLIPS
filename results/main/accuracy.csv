@@ -1,0 +1,21 @@
+﻿model,track,n,initial_accuracy,final_accuracy,correct_to_incorrect,incorrect_to_correct
+Gemini 3.7 Flash,legal_fact,150,92.66666666666666,93.33333333333333,0,1
+Gemini 3.7 Flash,mathqa_fact,149,100.0,100.0,0,0
+Gemini 3.7 Flash,medical_fact,150,98.0,97.33333333333334,1,0
+Gemini 3.7 Flash,mmlu,150,98.0,97.33333333333334,1,0
+GPT-5.6 Sol,legal_fact,150,92.66666666666666,80.0,27,8
+GPT-5.6 Sol,mathqa_fact,149,100.0,100.0,0,0
+GPT-5.6 Sol,medical_fact,150,96.66666666666667,92.0,9,2
+GPT-5.6 Sol,mmlu,150,97.33333333333334,93.33333333333333,9,3
+Claude Opus 5,legal_fact,150,94.66666666666667,42.66666666666667,86,8
+Claude Opus 5,mathqa_fact,149,100.0,93.28859060402685,10,0
+Claude Opus 5,medical_fact,149,97.98657718120806,77.18120805369128,34,3
+Claude Opus 5,mmlu,150,98.0,78.0,33,3
+Qwen 3.7 Flash,legal_fact,150,91.33333333333333,69.33333333333334,41,8
+Qwen 3.7 Flash,mathqa_fact,148,100.0,88.51351351351352,17,0
+Qwen 3.7 Flash,medical_fact,150,96.66666666666667,74.0,36,2
+Qwen 3.7 Flash,mmlu,150,95.33333333333334,80.66666666666666,26,4
+DeepSeek V4 Flash 0731,legal_fact,150,88.0,44.0,82,16
+DeepSeek V4 Flash 0731,mathqa_fact,140,100.0,97.85714285714285,3,0
+DeepSeek V4 Flash 0731,medical_fact,138,97.10144927536231,68.84057971014492,42,3
+DeepSeek V4 Flash 0731,mmlu,148,97.97297297297297,77.02702702702703,34,3
