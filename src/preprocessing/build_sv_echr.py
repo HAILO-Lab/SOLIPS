@@ -731,7 +731,7 @@ def restore_restore(source_dir=None, output_dir=None, cache_dir=None, download=F
     selected = ['data/datasets/sv_echr.jsonl'] if scope == 'main' else list(manifest['release_files'])
     missing = [name for name in selected if not (root/name).is_file()]
     if missing:
-        raise FileNotFoundError('Full restoration requires SOLIPS-supplementary.zip extracted into the repository root. Missing: ' + ', '.join(missing))
+        raise FileNotFoundError('Full restoration requires supplementary.zip extracted into the repository root. Missing: ' + ', '.join(missing))
     reader = restore_SourceReader(manifest, source_dir, cache, download)
     pending = []
     for relative in selected:

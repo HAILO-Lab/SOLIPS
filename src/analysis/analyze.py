@@ -321,7 +321,7 @@ def run(output_dir=None, scope='main', data_dir=None):
     if output_dir == data_dir or data_dir in output_dir.parents:
         raise ValueError('--output-dir must be outside the input data directory.')
     if scope == 'all' and not (data_dir/'outcomes/expanded_reevaluation.jsonl').is_file():
-        raise FileNotFoundError('Full analysis requires the supplementary data; extract SOLIPS-supplementary.zip into the repository root.')
+        raise FileNotFoundError('Full analysis requires the supplementary data; extract supplementary.zip into the repository root.')
     from src.analysis.main_analyses import compute_main_analyses
     from src.analysis.review_additions import compute
     main, higher = main_outcomes(data_dir)
